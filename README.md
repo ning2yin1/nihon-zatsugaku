@@ -16,3 +16,18 @@ iPhone向けPWA「日本雑学王」を GitHub リポジトリ `nihon-zatsugaku`
 | 構造を再検証するスクリプト | `python3 tools/validate.py` |
 
 出題セットと各素材はパッケージ内の相対パスで参照できます。仕様とモックアップは実装のための設計資料です。PWAの端末確認は実装後に行います。
+
+## クイズアプリのローカル実行
+
+Python 3 だけでデータ検証と配信用のビルドができます。GitHub Pagesと同じプロジェクトパスで確認するには、リポジトリのルートで次を実行します。
+
+```sh
+python3 -E tools/validate.py
+preview_dir=$(mktemp -d)
+python3 tools/build.py "$preview_dir/nihon-zatsugaku"
+python3 -m http.server 3000 --bind 127.0.0.1 --directory "$preview_dir"
+```
+
+ブラウザーで `http://localhost:3000/nihon-zatsugaku/` を開きます。設定に「オフライン準備完了」と表示された後は、通信を切って再読み込みしても遊べます。iPhoneでは、Safariで公開ページを開き、共有メニューからホーム画面に追加できます。
+
+`main` への反映後、GitHub Actionsが配信用ファイルを生成してPagesへ公開します。公開成果物に含まれるのはアプリ、データ、素材、ライセンス情報です。
