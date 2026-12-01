@@ -209,42 +209,54 @@ function quiz() {
   const q = item.question;
   const options = item.order.map(optionId => q.options.find(option => option.id === optionId));
   const answered = item.answer !== null;
-  const right = item.answer === q.correctOptionId;
-  const feedback = answered ? el('h1', {
-    class: right ? 'feedback' : 'feedback wrong', tabindex: '-1', role: 'status',
-  }, right ? '〇 正解！' : '× 不正解') : null;
+  const header = el('header', { class: 'quiz-head' },
+    el('span', {}, `${index + 1} / ${ROUND_SIZE} 問`),
+    progress(index + 1, ROUND_SIZE, '問題の進捗'));
+  const homeLink = action('‹ ホームへ', () => go('home'), 'back');
+  const imageButton = q.image ? button(
+    el('img', { src: q.image.path, class: 'question-image', alt: '出題画像' }),
+    () => zoomImage(q.image), 'image-button', { 'aria-label': '画像を拡大する' }) : null;
+
+  if (answered) {
+    const correct = options.find(option => option.id === q.correctOptionId);
+    const selected = options.find(option => option.id === item.answer);
+    const right = selected === correct;
+    const correctAnswer = el('div', { class: 'option correct review-answer' },
+      right ? null : el('span', { class: 'review-label' }, '正しい回答'), '〇 ' + correct.text);
+    const wrongAnswer = right ? null : el('div', { class: 'option wrong review-answer' },
+      el('span', { class: 'review-label' }, 'あなたの回答'), '× ' + selected.text);
+    return [
+      el('section', { class: 'stack quiz review-content', tabindex: '0', 'aria-label': '回答の詳細' }, header,
+        el('h1', { class: right ? 'feedback' : 'feedback wrong', tabindex: '-1', role: 'status' },
+          right ? '〇 正解！' : '× 不正解'),
+        el('h2', { class: 'prompt' }, q.question),
+        el('div', { class: 'options' }, wrongAnswer, correctAnswer),
+        el('aside', { class: 'fact' }, el('h2', {}, '豆知識'), el('p', {}, q.explanation)),
+        imageButton ? el('figure', { class: 'review-image' }, imageButton,
+          button('画像を拡大する', () => zoomImage(q.image), 'tool')) : null,
+        q.image && credits[q.image.path] ? el('details', {}, el('summary', {}, '画像の出典'),
+          creditContent(credits[q.image.path])) : null,
+        homeLink),
+      el('footer', { class: 'review-footer' },
+        button(index === ROUND_SIZE - 1 ? '結果を見る' : '次の問題へ', () => {
+          stopSpeech();
+          commit(next => ({ sound: advance(next, id, index) }), () => go('quiz'));
+        }, 'action primary')),
+    ];
+  }
+
   const hint = el('p', { class: 'notice', role: 'status', hidden: '' }, 'この端末では読み上げを利用できません。');
   const speech = button('問題と選択肢を読み上げる', () => speak(q, options, speech, hint), 'tool');
-  const image = q.image && !answered ? el('figure', {}, button(
-    el('img', { src: q.image.path, class: 'question-image', alt: '出題画像' }),
-    () => zoomImage(q.image), 'image-button', { 'aria-label': '画像を拡大する' }),
+  const image = imageButton ? el('figure', {}, imageButton,
     button('画像を拡大する', () => zoomImage(q.image), 'tool')) : null;
-  const optionList = el('div', { class: 'options' }, ...options.map(option => {
-    const correct = option.id === q.correctOptionId;
-    const selected = option.id === item.answer;
-    const style = answered && correct ? 'option correct' : answered && selected ? 'option wrong' : 'option';
-    const prefix = answered && correct ? '〇 ' : answered && selected ? '× ' : '';
-    return button(prefix + option.text, () => {
+  const optionList = el('div', { class: 'options' }, ...options.map(option =>
+    button(option.text, () => {
       stopSpeech();
       commit(next => ({ sound: answer(next, id, index, option.id) }), () => go('quiz'));
-    }, style, answered ? { disabled: '' } : {});
-  }));
-  return [el('section', { class: 'stack quiz' },
-    el('header', { class: 'quiz-head' },
-      el('span', {}, `${index + 1} / ${ROUND_SIZE} 問`),
-      progress(index + 1, ROUND_SIZE, '問題の進捗')),
-    feedback,
-    el(answered ? 'h2' : 'h1', { class: 'prompt', tabindex: '-1' }, q.question),
-    image,
-    answered ? null : speech, answered ? null : hint, optionList,
-    answered ? el('aside', { class: 'fact' }, el('h2', {}, '豆知識'), el('p', {}, q.explanation)) : null,
-    answered && q.image && credits[q.image.path] ? el('details', {}, el('summary', {}, '画像の出典'),
-      creditContent(credits[q.image.path])) : null,
-    answered ? button(index === ROUND_SIZE - 1 ? '結果を見る' : '次の問題へ', () => {
-      stopSpeech();
-      commit(next => ({ sound: advance(next, id, index) }), () => go('quiz'));
-    }, 'action primary') : null,
-    action('‹ ホームへ', () => go('home'), 'back'))];
+    }, 'option')));
+  return [el('section', { class: 'stack quiz' }, header,
+    el('h1', { class: 'prompt', tabindex: '-1' }, q.question),
+    image, speech, hint, optionList, homeLink)];
 }
 function metrics(items) {
   return el('dl', { class: 'metrics' }, ...items.map(([label, value]) =>
@@ -442,6 +454,9 @@ function render(focus = false) {
   document.documentElement.dataset.size = state.settings.size;
   document.body.classList.toggle('paper', screen === 'home' || (screen === 'quiz' && state.round.finished));
   const create = { home, quiz, stats: statistics, settings }[screen];
+  const round = state.round;
+  const reviewing = screen === 'quiz' && round && !round.finished && round.items[round.index].answer !== null;
+  root.classList.toggle('review', Boolean(reviewing));
   root.replaceChildren(...create());
   if (focus) {
     window.scrollTo(0, 0);
