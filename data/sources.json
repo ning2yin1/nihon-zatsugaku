@@ -1,0 +1,3488 @@
+{
+  "post": {
+    "id": "post",
+    "title": "住所の郵便番号（UTF-8全国一括）",
+    "publisher": "日本郵便",
+    "url": "https://www.post.japanpost.jp/service/search/zipcode/download/utf-zip.html"
+  },
+  "mlit-plates": {
+    "id": "mlit-plates",
+    "title": "ナンバープレート地域名表示と交付対象市区町村",
+    "publisher": "国土交通省",
+    "url": "https://www.mlit.go.jp/jidosha/content/001997562.pdf"
+  },
+  "jokaku-castle": {
+    "id": "jokaku-castle",
+    "title": "日本100名城一覧",
+    "publisher": "公益財団法人日本城郭協会",
+    "url": "https://jokaku.jp/business/great-castles/"
+  },
+  "jokaku-sequel": {
+    "id": "jokaku-sequel",
+    "title": "続日本100名城一覧",
+    "publisher": "公益財団法人日本城郭協会",
+    "url": "https://jokaku.jp/business/great-castles-sequel/"
+  },
+  "gsi-boundary": {
+    "id": "gsi-boundary",
+    "title": "地球地図日本（dataofjapan/land による変換版）",
+    "publisher": "国土地理院",
+    "url": "https://www.gsi.go.jp/kankyochiri/gm_jpn.html"
+  },
+  "geojson": {
+    "id": "geojson",
+    "title": "都道府県ポリゴン japan.geojson",
+    "publisher": "dataofjapan/land",
+    "url": "https://github.com/dataofjapan/land#%E8%A1%8C%E6%94%BF%E5%8C%BA%E5%88%86"
+  },
+  "pref-capitals": {
+    "id": "pref-capitals",
+    "title": "Prefectural capitals",
+    "publisher": "dataofjapan/land",
+    "url": "https://github.com/dataofjapan/land/blob/master/prefecturalCapital.csv"
+  },
+  "gsi-mountains": {
+    "id": "gsi-mountains",
+    "title": "日本の主な山岳標高一覧",
+    "publisher": "国土地理院",
+    "url": "https://maps.gsi.go.jp/3d/mountain/mountain.html"
+  },
+  "ndl-portrait-use": {
+    "id": "ndl-portrait-use",
+    "title": "近代日本人の肖像 ご利用について",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/about"
+  },
+  "ndl-person-12": {
+    "id": "ndl-person-12",
+    "title": "伊藤博文｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/12"
+  },
+  "ndl-person-32": {
+    "id": "ndl-person-32",
+    "title": "大久保利通｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/32"
+  },
+  "ndl-person-85": {
+    "id": "ndl-person-85",
+    "title": "西郷隆盛｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/85"
+  },
+  "ndl-person-65": {
+    "id": "ndl-person-65",
+    "title": "木戸孝允｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/65"
+  },
+  "ndl-person-51": {
+    "id": "ndl-person-51",
+    "title": "勝海舟｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/51"
+  },
+  "ndl-person-185": {
+    "id": "ndl-person-185",
+    "title": "福沢諭吉｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/185"
+  },
+  "ndl-person-292": {
+    "id": "ndl-person-292",
+    "title": "津田梅子｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/292"
+  },
+  "ndl-person-315": {
+    "id": "ndl-person-315",
+    "title": "樋口一葉｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/315"
+  },
+  "ndl-person-307": {
+    "id": "ndl-person-307",
+    "title": "夏目漱石｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/307"
+  },
+  "ndl-person-342": {
+    "id": "ndl-person-342",
+    "title": "森鴎外｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/342"
+  },
+  "ndl-person-312": {
+    "id": "ndl-person-312",
+    "title": "野口英世｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/312"
+  },
+  "ndl-person-347": {
+    "id": "ndl-person-347",
+    "title": "与謝野晶子｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/347"
+  },
+  "ndl-person-329": {
+    "id": "ndl-person-329",
+    "title": "正岡子規｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/329"
+  },
+  "ndl-person-104": {
+    "id": "ndl-person-104",
+    "title": "渋沢栄一｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/104"
+  },
+  "ndl-person-10": {
+    "id": "ndl-person-10",
+    "title": "板垣退助｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/10"
+  },
+  "ndl-person-33": {
+    "id": "ndl-person-33",
+    "title": "大隈重信｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/33"
+  },
+  "ndl-person-208": {
+    "id": "ndl-person-208",
+    "title": "山県有朋｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/208"
+  },
+  "ndl-person-18": {
+    "id": "ndl-person-18",
+    "title": "井上馨｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/18"
+  },
+  "ndl-person-194": {
+    "id": "ndl-person-194",
+    "title": "松方正義｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/194"
+  },
+  "ndl-person-23": {
+    "id": "ndl-person-23",
+    "title": "岩倉具視｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/23"
+  },
+  "ndl-person-237": {
+    "id": "ndl-person-237",
+    "title": "岩崎弥太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/237"
+  },
+  "ndl-person-147": {
+    "id": "ndl-person-147",
+    "title": "徳川慶喜｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/147"
+  },
+  "ndl-person-296": {
+    "id": "ndl-person-296",
+    "title": "徳川家達｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/296"
+  },
+  "ndl-person-259": {
+    "id": "ndl-person-259",
+    "title": "北里柴三郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/259"
+  },
+  "ndl-person-4414": {
+    "id": "ndl-person-4414",
+    "title": "高峰譲吉｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/4414"
+  },
+  "ndl-person-6183": {
+    "id": "ndl-person-6183",
+    "title": "南方熊楠｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6183"
+  },
+  "ndl-person-311": {
+    "id": "ndl-person-311",
+    "title": "新渡戸稲造｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/311"
+  },
+  "ndl-person-290": {
+    "id": "ndl-person-290",
+    "title": "田中正造｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/290"
+  },
+  "ndl-person-172": {
+    "id": "ndl-person-172",
+    "title": "原敬｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/172"
+  },
+  "ndl-person-350": {
+    "id": "ndl-person-350",
+    "title": "吉田茂｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/350"
+  },
+  "ndl-person-17": {
+    "id": "ndl-person-17",
+    "title": "犬養毅｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/17"
+  },
+  "ndl-person-47": {
+    "id": "ndl-person-47",
+    "title": "尾崎行雄｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/47"
+  },
+  "ndl-person-6214": {
+    "id": "ndl-person-6214",
+    "title": "松下幸之助｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6214"
+  },
+  "ndl-person-369": {
+    "id": "ndl-person-369",
+    "title": "小林一三｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/369"
+  },
+  "ndl-person-300": {
+    "id": "ndl-person-300",
+    "title": "豊田佐吉｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/300"
+  },
+  "ndl-person-302": {
+    "id": "ndl-person-302",
+    "title": "中江兆民｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/302"
+  },
+  "ndl-person-276": {
+    "id": "ndl-person-276",
+    "title": "島崎藤村｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/276"
+  },
+  "ndl-person-224": {
+    "id": "ndl-person-224",
+    "title": "芥川龍之介｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/224"
+  },
+  "ndl-person-4149": {
+    "id": "ndl-person-4149",
+    "title": "太宰治｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/4149"
+  },
+  "ndl-person-230": {
+    "id": "ndl-person-230",
+    "title": "泉鏡花｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/230"
+  },
+  "ndl-person-6082": {
+    "id": "ndl-person-6082",
+    "title": "萩原朔太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6082"
+  },
+  "ndl-person-4318": {
+    "id": "ndl-person-4318",
+    "title": "宮沢賢治｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/4318"
+  },
+  "ndl-person-6060": {
+    "id": "ndl-person-6060",
+    "title": "若山牧水｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6060"
+  },
+  "ndl-person-6081": {
+    "id": "ndl-person-6081",
+    "title": "北原白秋｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6081"
+  },
+  "ndl-person-6251": {
+    "id": "ndl-person-6251",
+    "title": "石川啄木｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6251"
+  },
+  "ndl-person-6254": {
+    "id": "ndl-person-6254",
+    "title": "高村光太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6254"
+  },
+  "ndl-person-6282": {
+    "id": "ndl-person-6282",
+    "title": "岡倉天心｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6282"
+  },
+  "ndl-person-346": {
+    "id": "ndl-person-346",
+    "title": "横山大観｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/346"
+  },
+  "ndl-person-6346": {
+    "id": "ndl-person-6346",
+    "title": "竹久夢二｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6346"
+  },
+  "ndl-person-380": {
+    "id": "ndl-person-380",
+    "title": "平塚らいてう｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/380"
+  },
+  "ndl-person-506": {
+    "id": "ndl-person-506",
+    "title": "市川房枝｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/506"
+  },
+  "ndl-person-43": {
+    "id": "ndl-person-43",
+    "title": "荻野吟子｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/43"
+  },
+  "ndl-person-168": {
+    "id": "ndl-person-168",
+    "title": "浜口雄幸｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/168"
+  },
+  "ndl-person-213": {
+    "id": "ndl-person-213",
+    "title": "山本権兵衛｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/213"
+  },
+  "ndl-person-141": {
+    "id": "ndl-person-141",
+    "title": "東郷平八郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/141"
+  },
+  "ndl-person-39": {
+    "id": "ndl-person-39",
+    "title": "大山巌｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/39"
+  },
+  "ndl-person-61": {
+    "id": "ndl-person-61",
+    "title": "川上操六｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/61"
+  },
+  "ndl-person-77": {
+    "id": "ndl-person-77",
+    "title": "児玉源太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/77"
+  },
+  "ndl-person-79": {
+    "id": "ndl-person-79",
+    "title": "後藤新平｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/79"
+  },
+  "ndl-person-83": {
+    "id": "ndl-person-83",
+    "title": "小村寿太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/83"
+  },
+  "ndl-person-199": {
+    "id": "ndl-person-199",
+    "title": "陸奥宗光｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/199"
+  },
+  "ndl-person-137": {
+    "id": "ndl-person-137",
+    "title": "寺内正毅｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/137"
+  },
+  "ndl-person-52": {
+    "id": "ndl-person-52",
+    "title": "桂太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/52"
+  },
+  "ndl-person-179": {
+    "id": "ndl-person-179",
+    "title": "平沼騏一郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/179"
+  },
+  "ndl-person-219": {
+    "id": "ndl-person-219",
+    "title": "若槻礼次郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/219"
+  },
+  "ndl-person-183": {
+    "id": "ndl-person-183",
+    "title": "広田弘毅｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/183"
+  },
+  "ndl-person-84": {
+    "id": "ndl-person-84",
+    "title": "西園寺公望｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/84"
+  },
+  "ndl-person-122": {
+    "id": "ndl-person-122",
+    "title": "高橋是清｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/122"
+  },
+  "ndl-person-268": {
+    "id": "ndl-person-268",
+    "title": "五代友厚｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/268"
+  },
+  "ndl-person-327": {
+    "id": "ndl-person-327",
+    "title": "前島密｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/327"
+  },
+  "ndl-person-71": {
+    "id": "ndl-person-71",
+    "title": "黒田清隆｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/71"
+  },
+  "ndl-person-28": {
+    "id": "ndl-person-28",
+    "title": "榎本武揚｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/28"
+  },
+  "ndl-person-242": {
+    "id": "ndl-person-242",
+    "title": "江藤新平｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/242"
+  },
+  "ndl-person-30": {
+    "id": "ndl-person-30",
+    "title": "大木喬任｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/30"
+  },
+  "ndl-person-217": {
+    "id": "ndl-person-217",
+    "title": "吉田松陰｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/217"
+  },
+  "ndl-person-121": {
+    "id": "ndl-person-121",
+    "title": "高杉晋作｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/121"
+  },
+  "ndl-person-38": {
+    "id": "ndl-person-38",
+    "title": "大村益次郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/38"
+  },
+  "ndl-person-207": {
+    "id": "ndl-person-207",
+    "title": "山岡鉄舟｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/207"
+  },
+  "ndl-person-86": {
+    "id": "ndl-person-86",
+    "title": "西郷従道｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/86"
+  },
+  "ndl-person-157": {
+    "id": "ndl-person-157",
+    "title": "新島襄｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/157"
+  },
+  "ndl-person-6038": {
+    "id": "ndl-person-6038",
+    "title": "新島八重｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6038"
+  },
+  "ndl-person-246": {
+    "id": "ndl-person-246",
+    "title": "大山捨松｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/246"
+  },
+  "ndl-person-470": {
+    "id": "ndl-person-470",
+    "title": "山川健次郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/470"
+  },
+  "ndl-person-281": {
+    "id": "ndl-person-281",
+    "title": "白瀬矗｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/281"
+  },
+  "ndl-person-240": {
+    "id": "ndl-person-240",
+    "title": "内村鑑三｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/240"
+  },
+  "ndl-person-238": {
+    "id": "ndl-person-238",
+    "title": "植村正久｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/238"
+  },
+  "ndl-person-322": {
+    "id": "ndl-person-322",
+    "title": "二葉亭四迷｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/322"
+  },
+  "ndl-person-6350": {
+    "id": "ndl-person-6350",
+    "title": "幸田露伴｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6350"
+  },
+  "ndl-person-6185": {
+    "id": "ndl-person-6185",
+    "title": "幸田文｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6185"
+  },
+  "ndl-person-6026": {
+    "id": "ndl-person-6026",
+    "title": "幸田延｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6026"
+  },
+  "ndl-person-6360": {
+    "id": "ndl-person-6360",
+    "title": "小泉八雲｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6360"
+  },
+  "ndl-person-6149": {
+    "id": "ndl-person-6149",
+    "title": "上田敏｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6149"
+  },
+  "ndl-person-6084": {
+    "id": "ndl-person-6084",
+    "title": "永井荷風｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6084"
+  },
+  "ndl-person-6058": {
+    "id": "ndl-person-6058",
+    "title": "谷崎潤一郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6058"
+  },
+  "ndl-person-6086": {
+    "id": "ndl-person-6086",
+    "title": "川端康成｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6086"
+  },
+  "ndl-person-6187": {
+    "id": "ndl-person-6187",
+    "title": "林芙美子｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6187"
+  },
+  "ndl-person-6300": {
+    "id": "ndl-person-6300",
+    "title": "長谷川時雨｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6300"
+  },
+  "ndl-person-6224": {
+    "id": "ndl-person-6224",
+    "title": "山田耕筰｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6224"
+  },
+  "ndl-person-6056": {
+    "id": "ndl-person-6056",
+    "title": "滝廉太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6056"
+  },
+  "ndl-person-6007": {
+    "id": "ndl-person-6007",
+    "title": "三浦環｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6007"
+  },
+  "ndl-person-6260": {
+    "id": "ndl-person-6260",
+    "title": "鈴木三重吉｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6260"
+  },
+  "ndl-person-362": {
+    "id": "ndl-person-362",
+    "title": "五島慶太｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/362"
+  },
+  "ndl-person-480": {
+    "id": "ndl-person-480",
+    "title": "根津嘉一郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/480"
+  },
+  "ndl-person-6091": {
+    "id": "ndl-person-6091",
+    "title": "島津斉彬｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6091"
+  },
+  "ndl-person-87": {
+    "id": "ndl-person-87",
+    "title": "斎藤実｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/87"
+  },
+  "ndl-person-218": {
+    "id": "ndl-person-218",
+    "title": "米内光政｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/218"
+  },
+  "ndl-person-298": {
+    "id": "ndl-person-298",
+    "title": "徳富蘇峰｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/298"
+  },
+  "ndl-person-6114": {
+    "id": "ndl-person-6114",
+    "title": "上野彦馬｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6114"
+  },
+  "ndl-person-6115": {
+    "id": "ndl-person-6115",
+    "title": "下岡蓮杖｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6115"
+  },
+  "ndl-person-6134": {
+    "id": "ndl-person-6134",
+    "title": "伊沢修二｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6134"
+  },
+  "ndl-person-6452": {
+    "id": "ndl-person-6452",
+    "title": "人見絹枝｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6452"
+  },
+  "ndl-person-253": {
+    "id": "ndl-person-253",
+    "title": "嘉納治五郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/253"
+  },
+  "ndl-person-6062": {
+    "id": "ndl-person-6062",
+    "title": "植木枝盛｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6062"
+  },
+  "ndl-person-328": {
+    "id": "ndl-person-328",
+    "title": "牧野富太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/328"
+  },
+  "ndl-person-6078": {
+    "id": "ndl-person-6078",
+    "title": "寺田寅彦｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6078"
+  },
+  "ndl-person-6080": {
+    "id": "ndl-person-6080",
+    "title": "湯川秀樹｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6080"
+  },
+  "ndl-person-6049": {
+    "id": "ndl-person-6049",
+    "title": "志賀潔｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6049"
+  },
+  "ndl-person-6356": {
+    "id": "ndl-person-6356",
+    "title": "鈴木梅太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6356"
+  },
+  "ndl-person-6473": {
+    "id": "ndl-person-6473",
+    "title": "池田菊苗｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6473"
+  },
+  "ndl-person-204": {
+    "id": "ndl-person-204",
+    "title": "森有礼｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/204"
+  },
+  "ndl-person-6092": {
+    "id": "ndl-person-6092",
+    "title": "大槻文彦｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6092"
+  },
+  "ndl-person-345": {
+    "id": "ndl-person-345",
+    "title": "横井小楠｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/345"
+  },
+  "ndl-person-6122": {
+    "id": "ndl-person-6122",
+    "title": "河井継之助｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6122"
+  },
+  "ndl-person-91": {
+    "id": "ndl-person-91",
+    "title": "佐久間象山｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/91"
+  },
+  "ndl-person-75": {
+    "id": "ndl-person-75",
+    "title": "河野広中｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/75"
+  },
+  "ndl-person-318": {
+    "id": "ndl-person-318",
+    "title": "福田英子｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/318"
+  },
+  "ndl-person-6253": {
+    "id": "ndl-person-6253",
+    "title": "幸徳秋水｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6253"
+  },
+  "ndl-person-6247": {
+    "id": "ndl-person-6247",
+    "title": "与謝野鉄幹｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6247"
+  },
+  "ndl-person-6059": {
+    "id": "ndl-person-6059",
+    "title": "田山花袋｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6059"
+  },
+  "ndl-person-234": {
+    "id": "ndl-person-234",
+    "title": "井上哲次郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/234"
+  },
+  "ndl-person-6009": {
+    "id": "ndl-person-6009",
+    "title": "井上円了｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6009"
+  },
+  "ndl-person-299": {
+    "id": "ndl-person-299",
+    "title": "富岡鉄斎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/299"
+  },
+  "ndl-person-265": {
+    "id": "ndl-person-265",
+    "title": "黒田清輝｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/265"
+  },
+  "ndl-person-5177": {
+    "id": "ndl-person-5177",
+    "title": "藤島武二｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/5177"
+  },
+  "ndl-person-4086": {
+    "id": "ndl-person-4086",
+    "title": "朝倉文夫｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/4086"
+  },
+  "ndl-person-81": {
+    "id": "ndl-person-81",
+    "title": "近衛文麿｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/81"
+  },
+  "ndl-person-274": {
+    "id": "ndl-person-274",
+    "title": "幣原喜重郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/274"
+  },
+  "ndl-person-120": {
+    "id": "ndl-person-120",
+    "title": "高島鞆之助｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/120"
+  },
+  "ndl-person-14": {
+    "id": "ndl-person-14",
+    "title": "伊東巳代治｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/14"
+  },
+  "ndl-person-57": {
+    "id": "ndl-person-57",
+    "title": "金子堅太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/57"
+  },
+  "ndl-person-190": {
+    "id": "ndl-person-190",
+    "title": "星亨｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/190"
+  },
+  "ndl-person-249": {
+    "id": "ndl-person-249",
+    "title": "尾崎紅葉｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/249"
+  },
+  "ndl-person-178": {
+    "id": "ndl-person-178",
+    "title": "平田東助｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/178"
+  },
+  "ndl-person-286": {
+    "id": "ndl-person-286",
+    "title": "田口卯吉｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/286"
+  },
+  "ndl-person-6004": {
+    "id": "ndl-person-6004",
+    "title": "津田仙｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6004"
+  },
+  "ndl-person-106": {
+    "id": "ndl-person-106",
+    "title": "島津久光｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/106"
+  },
+  "ndl-person-494": {
+    "id": "ndl-person-494",
+    "title": "小山健三｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/494"
+  },
+  "ndl-person-543": {
+    "id": "ndl-person-543",
+    "title": "福沢桃介｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/543"
+  },
+  "ndl-person-6162": {
+    "id": "ndl-person-6162",
+    "title": "川上眉山｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6162"
+  },
+  "ndl-person-378": {
+    "id": "ndl-person-378",
+    "title": "馬場恒吾｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/378"
+  },
+  "ndl-person-599": {
+    "id": "ndl-person-599",
+    "title": "木下尚江｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/599"
+  },
+  "ndl-person-6442": {
+    "id": "ndl-person-6442",
+    "title": "中川小十郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6442"
+  },
+  "ndl-person-6303": {
+    "id": "ndl-person-6303",
+    "title": "今井邦子｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6303"
+  },
+  "ndl-person-279": {
+    "id": "ndl-person-279",
+    "title": "下村観山｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/279"
+  },
+  "ndl-person-6429": {
+    "id": "ndl-person-6429",
+    "title": "明石照男｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6429"
+  },
+  "ndl-person-6443": {
+    "id": "ndl-person-6443",
+    "title": "高橋一勝｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6443"
+  },
+  "ndl-person-425": {
+    "id": "ndl-person-425",
+    "title": "小金義照｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/425"
+  },
+  "ndl-person-256": {
+    "id": "ndl-person-256",
+    "title": "河上肇｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/256"
+  },
+  "ndl-person-6252": {
+    "id": "ndl-person-6252",
+    "title": "岩野泡鳴｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6252"
+  },
+  "ndl-person-6371": {
+    "id": "ndl-person-6371",
+    "title": "村上英俊｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6371"
+  },
+  "ndl-person-6361": {
+    "id": "ndl-person-6361",
+    "title": "長瀬富郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6361"
+  },
+  "ndl-person-332": {
+    "id": "ndl-person-332",
+    "title": "松井須磨子｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/332"
+  },
+  "ndl-person-211": {
+    "id": "ndl-person-211",
+    "title": "山田顕義｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/211"
+  },
+  "ndl-person-4211": {
+    "id": "ndl-person-4211",
+    "title": "岡崎嘉平太｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/4211"
+  },
+  "ndl-person-4353": {
+    "id": "ndl-person-4353",
+    "title": "桑原隲蔵｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/4353"
+  },
+  "ndl-person-562": {
+    "id": "ndl-person-562",
+    "title": "浜口梧陵｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/562"
+  },
+  "ndl-person-498": {
+    "id": "ndl-person-498",
+    "title": "岩下清周｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/498"
+  },
+  "ndl-person-50": {
+    "id": "ndl-person-50",
+    "title": "片岡七郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/50"
+  },
+  "ndl-person-4319": {
+    "id": "ndl-person-4319",
+    "title": "宮沢裕｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/4319"
+  },
+  "ndl-person-151": {
+    "id": "ndl-person-151",
+    "title": "中島信行｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/151"
+  },
+  "ndl-person-6217": {
+    "id": "ndl-person-6217",
+    "title": "金森又一郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6217"
+  },
+  "ndl-person-6367": {
+    "id": "ndl-person-6367",
+    "title": "川上冬崖｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6367"
+  },
+  "ndl-person-6297": {
+    "id": "ndl-person-6297",
+    "title": "大塚楠緒子｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6297"
+  },
+  "ndl-person-4098": {
+    "id": "ndl-person-4098",
+    "title": "姉崎正治｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/4098"
+  },
+  "ndl-person-551": {
+    "id": "ndl-person-551",
+    "title": "富井政章｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/551"
+  },
+  "ndl-person-6427": {
+    "id": "ndl-person-6427",
+    "title": "白井光太郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6427"
+  },
+  "ndl-person-6620": {
+    "id": "ndl-person-6620",
+    "title": "河鍋暁斎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6620"
+  },
+  "ndl-person-6139": {
+    "id": "ndl-person-6139",
+    "title": "水野年方｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6139"
+  },
+  "ndl-person-471": {
+    "id": "ndl-person-471",
+    "title": "芳川顕正｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/471"
+  },
+  "ndl-person-6108": {
+    "id": "ndl-person-6108",
+    "title": "新村出｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6108"
+  },
+  "ndl-person-6097": {
+    "id": "ndl-person-6097",
+    "title": "本野一郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6097"
+  },
+  "ndl-person-5175": {
+    "id": "ndl-person-5175",
+    "title": "前原一誠｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/5175"
+  },
+  "ndl-person-569": {
+    "id": "ndl-person-569",
+    "title": "本山彦一｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/569"
+  },
+  "ndl-person-6521": {
+    "id": "ndl-person-6521",
+    "title": "今尾景年｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6521"
+  },
+  "ndl-person-564": {
+    "id": "ndl-person-564",
+    "title": "伊集院彦吉｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/564"
+  },
+  "ndl-person-6003": {
+    "id": "ndl-person-6003",
+    "title": "広岡浅子｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6003"
+  },
+  "ndl-person-358": {
+    "id": "ndl-person-358",
+    "title": "桜内幸雄｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/358"
+  },
+  "ndl-person-587": {
+    "id": "ndl-person-587",
+    "title": "佐々木惣一｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/587"
+  },
+  "ndl-person-6041": {
+    "id": "ndl-person-6041",
+    "title": "鈴木三郎助（二代）｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6041"
+  },
+  "ndl-person-186": {
+    "id": "ndl-person-186",
+    "title": "福島安正｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/186"
+  },
+  "ndl-person-6103": {
+    "id": "ndl-person-6103",
+    "title": "海老名弾正｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6103"
+  },
+  "ndl-person-333": {
+    "id": "ndl-person-333",
+    "title": "松岡洋右｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/333"
+  },
+  "ndl-person-572": {
+    "id": "ndl-person-572",
+    "title": "岡野敬次郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/572"
+  },
+  "ndl-person-6014": {
+    "id": "ndl-person-6014",
+    "title": "クーデンホーフ光子｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6014"
+  },
+  "ndl-person-579": {
+    "id": "ndl-person-579",
+    "title": "石黒忠篤｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/579"
+  },
+  "ndl-person-451": {
+    "id": "ndl-person-451",
+    "title": "添田寿一｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/451"
+  },
+  "ndl-person-4148": {
+    "id": "ndl-person-4148",
+    "title": "高橋正雄｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/4148"
+  },
+  "ndl-person-415": {
+    "id": "ndl-person-415",
+    "title": "須磨弥吉郎｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/415"
+  },
+  "ndl-person-6283": {
+    "id": "ndl-person-6283",
+    "title": "北一輝｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/6283"
+  },
+  "ndl-person-169": {
+    "id": "ndl-person-169",
+    "title": "浜田市助｜近代日本人の肖像",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/portrait/datas/169"
+  },
+  "himeji-commons": {
+    "id": "himeji-commons",
+    "title": "File:Himeji Castle Japan.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Himeji_Castle_Japan.jpg"
+  },
+  "jherit-story038": {
+    "id": "jherit-story038",
+    "title": "日本遺産ポータル｜構成文化財 story038",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story038/culturalproperties/"
+  },
+  "jherit-story018": {
+    "id": "jherit-story018",
+    "title": "日本遺産ポータル｜構成文化財 story018",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story018/culturalproperties/"
+  },
+  "jherit-story039": {
+    "id": "jherit-story039",
+    "title": "日本遺産ポータル｜構成文化財 story039",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story039/culturalproperties/"
+  },
+  "jherit-story025": {
+    "id": "jherit-story025",
+    "title": "日本遺産ポータル｜構成文化財 story025",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story025/culturalproperties/"
+  },
+  "jherit-story052": {
+    "id": "jherit-story052",
+    "title": "日本遺産ポータル｜構成文化財 story052",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story052/culturalproperties/"
+  },
+  "jherit-story037": {
+    "id": "jherit-story037",
+    "title": "日本遺産ポータル｜構成文化財 story037",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story037/culturalproperties/"
+  },
+  "jherit-story103": {
+    "id": "jherit-story103",
+    "title": "日本遺産ポータル｜構成文化財 story103",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story103/culturalproperties/"
+  },
+  "jherit-story066": {
+    "id": "jherit-story066",
+    "title": "日本遺産ポータル｜構成文化財 story066",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story066/culturalproperties/"
+  },
+  "jherit-story067": {
+    "id": "jherit-story067",
+    "title": "日本遺産ポータル｜構成文化財 story067",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story067/culturalproperties/"
+  },
+  "jherit-story082": {
+    "id": "jherit-story082",
+    "title": "日本遺産ポータル｜構成文化財 story082",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story082/culturalproperties/"
+  },
+  "jherit-story084": {
+    "id": "jherit-story084",
+    "title": "日本遺産ポータル｜構成文化財 story084",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story084/culturalproperties/"
+  },
+  "jherit-story069": {
+    "id": "jherit-story069",
+    "title": "日本遺産ポータル｜構成文化財 story069",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story069/culturalproperties/"
+  },
+  "jherit-story019": {
+    "id": "jherit-story019",
+    "title": "日本遺産ポータル｜構成文化財 story019",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story019/culturalproperties/"
+  },
+  "jherit-story056": {
+    "id": "jherit-story056",
+    "title": "日本遺産ポータル｜構成文化財 story056",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story056/culturalproperties/"
+  },
+  "jherit-story021": {
+    "id": "jherit-story021",
+    "title": "日本遺産ポータル｜構成文化財 story021",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story021/culturalproperties/"
+  },
+  "jherit-story087": {
+    "id": "jherit-story087",
+    "title": "日本遺産ポータル｜構成文化財 story087",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story087/culturalproperties/"
+  },
+  "jherit-story002": {
+    "id": "jherit-story002",
+    "title": "日本遺産ポータル｜構成文化財 story002",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story002/culturalproperties/"
+  },
+  "jherit-story041": {
+    "id": "jherit-story041",
+    "title": "日本遺産ポータル｜構成文化財 story041",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story041/culturalproperties/"
+  },
+  "jherit-story023": {
+    "id": "jherit-story023",
+    "title": "日本遺産ポータル｜構成文化財 story023",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story023/culturalproperties/"
+  },
+  "jherit-story088": {
+    "id": "jherit-story088",
+    "title": "日本遺産ポータル｜構成文化財 story088",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story088/culturalproperties/"
+  },
+  "jherit-story089": {
+    "id": "jherit-story089",
+    "title": "日本遺産ポータル｜構成文化財 story089",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story089/culturalproperties/"
+  },
+  "jherit-story003": {
+    "id": "jherit-story003",
+    "title": "日本遺産ポータル｜構成文化財 story003",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story003/culturalproperties/"
+  },
+  "jherit-story005": {
+    "id": "jherit-story005",
+    "title": "日本遺産ポータル｜構成文化財 story005",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story005/culturalproperties/"
+  },
+  "jherit-story060": {
+    "id": "jherit-story060",
+    "title": "日本遺産ポータル｜構成文化財 story060",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story060/culturalproperties/"
+  },
+  "jherit-story028": {
+    "id": "jherit-story028",
+    "title": "日本遺産ポータル｜構成文化財 story028",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story028/culturalproperties/"
+  },
+  "jherit-story006": {
+    "id": "jherit-story006",
+    "title": "日本遺産ポータル｜構成文化財 story006",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story006/culturalproperties/"
+  },
+  "jherit-story094": {
+    "id": "jherit-story094",
+    "title": "日本遺産ポータル｜構成文化財 story094",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story094/culturalproperties/"
+  },
+  "jherit-story072": {
+    "id": "jherit-story072",
+    "title": "日本遺産ポータル｜構成文化財 story072",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story072/culturalproperties/"
+  },
+  "jherit-story073": {
+    "id": "jherit-story073",
+    "title": "日本遺産ポータル｜構成文化財 story073",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story073/culturalproperties/"
+  },
+  "jherit-story044": {
+    "id": "jherit-story044",
+    "title": "日本遺産ポータル｜構成文化財 story044",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story044/culturalproperties/"
+  },
+  "jherit-story097": {
+    "id": "jherit-story097",
+    "title": "日本遺産ポータル｜構成文化財 story097",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story097/culturalproperties/"
+  },
+  "jherit-story099": {
+    "id": "jherit-story099",
+    "title": "日本遺産ポータル｜構成文化財 story099",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story099/culturalproperties/"
+  },
+  "jherit-story033": {
+    "id": "jherit-story033",
+    "title": "日本遺産ポータル｜構成文化財 story033",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story033/culturalproperties/"
+  },
+  "jherit-story064": {
+    "id": "jherit-story064",
+    "title": "日本遺産ポータル｜構成文化財 story064",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story064/culturalproperties/"
+  },
+  "jherit-story065": {
+    "id": "jherit-story065",
+    "title": "日本遺産ポータル｜構成文化財 story065",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story065/culturalproperties/"
+  },
+  "jherit-story015": {
+    "id": "jherit-story015",
+    "title": "日本遺産ポータル｜構成文化財 story015",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story015/culturalproperties/"
+  },
+  "jherit-story080": {
+    "id": "jherit-story080",
+    "title": "日本遺産ポータル｜構成文化財 story080",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story080/culturalproperties/"
+  },
+  "jherit-story083": {
+    "id": "jherit-story083",
+    "title": "日本遺産ポータル｜構成文化財 story083",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story083/culturalproperties/"
+  },
+  "jherit-story017": {
+    "id": "jherit-story017",
+    "title": "日本遺産ポータル｜構成文化財 story017",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story017/culturalproperties/"
+  },
+  "jherit-story085": {
+    "id": "jherit-story085",
+    "title": "日本遺産ポータル｜構成文化財 story085",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story085/culturalproperties/"
+  },
+  "jherit-story001": {
+    "id": "jherit-story001",
+    "title": "日本遺産ポータル｜構成文化財 story001",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story001/culturalproperties/"
+  },
+  "jherit-story057": {
+    "id": "jherit-story057",
+    "title": "日本遺産ポータル｜構成文化財 story057",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story057/culturalproperties/"
+  },
+  "jherit-story070": {
+    "id": "jherit-story070",
+    "title": "日本遺産ポータル｜構成文化財 story070",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story070/culturalproperties/"
+  },
+  "jherit-story029": {
+    "id": "jherit-story029",
+    "title": "日本遺産ポータル｜構成文化財 story029",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story029/culturalproperties/"
+  },
+  "jherit-story042": {
+    "id": "jherit-story042",
+    "title": "日本遺産ポータル｜構成文化財 story042",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story042/culturalproperties/"
+  },
+  "jherit-story030": {
+    "id": "jherit-story030",
+    "title": "日本遺産ポータル｜構成文化財 story030",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story030/culturalproperties/"
+  },
+  "jherit-story078": {
+    "id": "jherit-story078",
+    "title": "日本遺産ポータル｜構成文化財 story078",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story078/culturalproperties/"
+  },
+  "jherit-story049": {
+    "id": "jherit-story049",
+    "title": "日本遺産ポータル｜構成文化財 story049",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story049/culturalproperties/"
+  },
+  "jherit-story014": {
+    "id": "jherit-story014",
+    "title": "日本遺産ポータル｜構成文化財 story014",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story014/culturalproperties/"
+  },
+  "jherit-story051": {
+    "id": "jherit-story051",
+    "title": "日本遺産ポータル｜構成文化財 story051",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story051/culturalproperties/"
+  },
+  "jherit-story053": {
+    "id": "jherit-story053",
+    "title": "日本遺産ポータル｜構成文化財 story053",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story053/culturalproperties/"
+  },
+  "jherit-story004": {
+    "id": "jherit-story004",
+    "title": "日本遺産ポータル｜構成文化財 story004",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story004/culturalproperties/"
+  },
+  "jherit-story093": {
+    "id": "jherit-story093",
+    "title": "日本遺産ポータル｜構成文化財 story093",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story093/culturalproperties/"
+  },
+  "jherit-story062": {
+    "id": "jherit-story062",
+    "title": "日本遺産ポータル｜構成文化財 story062",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story062/culturalproperties/"
+  },
+  "jherit-story074": {
+    "id": "jherit-story074",
+    "title": "日本遺産ポータル｜構成文化財 story074",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story074/culturalproperties/"
+  },
+  "maff-46_8_nagasaki": {
+    "id": "maff-46_8_nagasaki",
+    "title": "うちの郷土料理｜ちゃんぽん",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/46_8_nagasaki.html"
+  },
+  "maff-houtou_yama_nashi": {
+    "id": "maff-houtou_yama_nashi",
+    "title": "うちの郷土料理｜ほうとう",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/houtou_yama_nashi.html"
+  },
+  "maff-chikin_nanban_miyazaki": {
+    "id": "maff-chikin_nanban_miyazaki",
+    "title": "うちの郷土料理｜チキン南蛮",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/chikin_nanban_miyazaki.html"
+  },
+  "maff-futatabi_dango_miyazaki": {
+    "id": "maff-futatabi_dango_miyazaki",
+    "title": "うちの郷土料理｜ふたたびだんご",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/futatabi_dango_miyazaki.html"
+  },
+  "maff-46_7_nagasaki": {
+    "id": "maff-46_7_nagasaki",
+    "title": "うちの郷土料理｜皿うどん",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/46_7_nagasaki.html"
+  },
+  "maff-yaseuma_oita": {
+    "id": "maff-yaseuma_oita",
+    "title": "うちの郷土料理｜やせうま",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/yaseuma_oita.html"
+  },
+  "maff-29_6_akita": {
+    "id": "maff-29_6_akita",
+    "title": "うちの郷土料理｜きりたんぽ鍋",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/29_6_akita.html"
+  },
+  "maff-kappo_dori_miyazaki": {
+    "id": "maff-kappo_dori_miyazaki",
+    "title": "うちの郷土料理｜かっぽ鶏",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kappo_dori_miyazaki.html"
+  },
+  "maff-senbei_jiru_aomori": {
+    "id": "maff-senbei_jiru_aomori",
+    "title": "うちの郷土料理｜せんべい汁",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/senbei_jiru_aomori.html"
+  },
+  "maff-acyara_zuke_fukuoka": {
+    "id": "maff-acyara_zuke_fukuoka",
+    "title": "うちの郷土料理｜あちゃら漬け",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/acyara_zuke_fukuoka.html"
+  },
+  "maff-45_23_saga": {
+    "id": "maff-45_23_saga",
+    "title": "うちの郷土料理｜ふつもち",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/45_23_saga.html"
+  },
+  "maff-46_29_nagasaki": {
+    "id": "maff-46_29_nagasaki",
+    "title": "うちの郷土料理｜ハトシ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/46_29_nagasaki.html"
+  },
+  "maff-tojiko_mame_kumamoto": {
+    "id": "maff-tojiko_mame_kumamoto",
+    "title": "うちの郷土料理｜とじこ豆",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/tojiko_mame_kumamoto.html"
+  },
+  "maff-taraosa_oita": {
+    "id": "maff-taraosa_oita",
+    "title": "うちの郷土料理｜たらおさ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/taraosa_oita.html"
+  },
+  "maff-somage_miyazaki": {
+    "id": "maff-somage_miyazaki",
+    "title": "うちの郷土料理｜そまげ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/somage_miyazaki.html"
+  },
+  "maff-kibinagonosashimi_kagoshima": {
+    "id": "maff-kibinagonosashimi_kagoshima",
+    "title": "うちの郷土料理｜きびなごの刺身",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kibinagonosashimi_kagoshima.html"
+  },
+  "maff-47_11_okinawa": {
+    "id": "maff-47_11_okinawa",
+    "title": "うちの郷土料理｜ゴーヤーチャンプルー",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/47_11_okinawa.html"
+  },
+  "maff-kasubenonitsuke_hokkaido": {
+    "id": "maff-kasubenonitsuke_hokkaido",
+    "title": "うちの郷土料理｜カスベの煮付け",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kasubenonitsuke_hokkaido.html"
+  },
+  "maff-kyabetsu_to_masuno_tsuke_mono_aomori": {
+    "id": "maff-kyabetsu_to_masuno_tsuke_mono_aomori",
+    "title": "うちの郷土料理｜キャベツとマスの漬物",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kyabetsu_to_masuno_tsuke_mono_aomori.html"
+  },
+  "maff-28_30_iwate": {
+    "id": "maff-28_30_iwate",
+    "title": "うちの郷土料理｜ぬっぺい汁",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/28_30_iwate.html"
+  },
+  "maff-zunda_mochi_miyagi": {
+    "id": "maff-zunda_mochi_miyagi",
+    "title": "うちの郷土料理｜ずんだ餅",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/zunda_mochi_miyagi.html"
+  },
+  "maff-omizuke_yamagata": {
+    "id": "maff-omizuke_yamagata",
+    "title": "うちの郷土料理｜おみ漬",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/omizuke_yamagata.html"
+  },
+  "maff-30_11_fukushima": {
+    "id": "maff-30_11_fukushima",
+    "title": "うちの郷土料理｜つゆ煮しめ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/30_11_fukushima.html"
+  },
+  "maff-hamagurigohan_ibaraki": {
+    "id": "maff-hamagurigohan_ibaraki",
+    "title": "うちの郷土料理｜はまぐりごはん",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/hamagurigohan_ibaraki.html"
+  },
+  "maff-31_14_tochigi": {
+    "id": "maff-31_14_tochigi",
+    "title": "うちの郷土料理｜いなりずし",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/31_14_tochigi.html"
+  },
+  "maff-32_22_gunma": {
+    "id": "maff-32_22_gunma",
+    "title": "うちの郷土料理｜じりやき",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/32_22_gunma.html"
+  },
+  "maff-33_11_saitama": {
+    "id": "maff-33_11_saitama",
+    "title": "うちの郷土料理｜みそポテト",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/33_11_saitama.html"
+  },
+  "maff-fuukashi_chiba": {
+    "id": "maff-fuukashi_chiba",
+    "title": "うちの郷土料理｜ふうかし",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/fuukashi_chiba.html"
+  },
+  "maff-34_13_tokyo": {
+    "id": "maff-34_13_tokyo",
+    "title": "うちの郷土料理｜かんぴょう巻き",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/34_13_tokyo.html"
+  },
+  "maff-35_19_kanagawa": {
+    "id": "maff-35_19_kanagawa",
+    "title": "うちの郷土料理｜小田原かまぼこ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/35_19_kanagawa.html"
+  },
+  "maff-sasa_zushi_niigata": {
+    "id": "maff-sasa_zushi_niigata",
+    "title": "うちの郷土料理｜笹寿司",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/sasa_zushi_niigata.html"
+  },
+  "maff-37_29_toyama": {
+    "id": "maff-37_29_toyama",
+    "title": "うちの郷土料理｜つぼ煮",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/37_29_toyama.html"
+  },
+  "maff-suizen_ishikawa": {
+    "id": "maff-suizen_ishikawa",
+    "title": "うちの郷土料理｜すいぜん",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/suizen_ishikawa.html"
+  },
+  "maff-funo_karashi_ae_fukui": {
+    "id": "maff-funo_karashi_ae_fukui",
+    "title": "うちの郷土料理｜麩の辛し和え",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/funo_karashi_ae_fukui.html"
+  },
+  "maff-nozawana_zuke_nagano": {
+    "id": "maff-nozawana_zuke_nagano",
+    "title": "うちの郷土料理｜野沢菜漬",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/nozawana_zuke_nagano.html"
+  },
+  "maff-38_24_gifu": {
+    "id": "maff-38_24_gifu",
+    "title": "うちの郷土料理｜つぎ汁",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/38_24_gifu.html"
+  },
+  "maff-36_9_shizuoka": {
+    "id": "maff-36_9_shizuoka",
+    "title": "うちの郷土料理｜御厨そば",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/36_9_shizuoka.html"
+  },
+  "maff-kishimen_aichi": {
+    "id": "maff-kishimen_aichi",
+    "title": "うちの郷土料理｜きしめん",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kishimen_aichi.html"
+  },
+  "maff-same_namasu_mie": {
+    "id": "maff-same_namasu_mie",
+    "title": "うちの郷土料理｜さめなます",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/same_namasu_mie.html"
+  },
+  "maff-koayuno_sanshou_ni_shiga": {
+    "id": "maff-koayuno_sanshou_ni_shiga",
+    "title": "うちの郷土料理｜小あゆの山椒煮",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/koayuno_sanshou_ni_shiga.html"
+  },
+  "maff-matsutakegohan_kyoto": {
+    "id": "maff-matsutakegohan_kyoto",
+    "title": "うちの郷土料理｜松茸ごはん",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/matsutakegohan_kyoto.html"
+  },
+  "maff-39_7_osaka": {
+    "id": "maff-39_7_osaka",
+    "title": "うちの郷土料理｜白味噌雑煮",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/39_7_osaka.html"
+  },
+  "maff-40_29_hyogo": {
+    "id": "maff-40_29_hyogo",
+    "title": "うちの郷土料理｜いびつもち",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/40_29_hyogo.html"
+  },
+  "maff-dengara_nara": {
+    "id": "maff-dengara_nara",
+    "title": "うちの郷土料理｜でんがら",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/dengara_nara.html"
+  },
+  "maff-mehari_zushi_wakayama": {
+    "id": "maff-mehari_zushi_wakayama",
+    "title": "うちの郷土料理｜めはりずし",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/mehari_zushi_wakayama.html"
+  },
+  "maff-aka_garei_no_komaburi_tottori": {
+    "id": "maff-aka_garei_no_komaburi_tottori",
+    "title": "うちの郷土料理｜アカガレイの子まぶり",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/aka_garei_no_komaburi_tottori.html"
+  },
+  "maff-sumoji_shimane": {
+    "id": "maff-sumoji_shimane",
+    "title": "うちの郷土料理｜すもじ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/sumoji_shimane.html"
+  },
+  "maff-41_13_okayama": {
+    "id": "maff-41_13_okayama",
+    "title": "うちの郷土料理｜ブリ雑煮",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/41_13_okayama.html"
+  },
+  "maff-42_19_hiroshima": {
+    "id": "maff-42_19_hiroshima",
+    "title": "うちの郷土料理｜あずま",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/42_19_hiroshima.html"
+  },
+  "maff-43_20_yamaguchi": {
+    "id": "maff-43_20_yamaguchi",
+    "title": "うちの郷土料理｜わかめの醤油漬け",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/43_20_yamaguchi.html"
+  },
+  "maff-44_14_tokushima": {
+    "id": "maff-44_14_tokushima",
+    "title": "うちの郷土料理｜ゆべし",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/44_14_tokushima.html"
+  },
+  "maff-shouyu_mame_kagawa": {
+    "id": "maff-shouyu_mame_kagawa",
+    "title": "うちの郷土料理｜しょうゆ豆",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/shouyu_mame_kagawa.html"
+  },
+  "maff-houraku_yaki_ehime": {
+    "id": "maff-houraku_yaki_ehime",
+    "title": "うちの郷土料理｜法楽焼",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/houraku_yaki_ehime.html"
+  },
+  "maff-kyuritokawaebinonimono_kochi": {
+    "id": "maff-kyuritokawaebinonimono_kochi",
+    "title": "うちの郷土料理｜きゅうりと川エビの煮物",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kyuritokawaebinonimono_kochi.html"
+  },
+  "maff-senbuki_mage_fukuoka": {
+    "id": "maff-senbuki_mage_fukuoka",
+    "title": "うちの郷土料理｜せんぶきまげ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/senbuki_mage_fukuoka.html"
+  },
+  "maff-45_11_saga": {
+    "id": "maff-45_11_saga",
+    "title": "うちの郷土料理｜ゆでだご",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/45_11_saga.html"
+  },
+  "maff-koppa_mochi_kumamoto": {
+    "id": "maff-koppa_mochi_kumamoto",
+    "title": "うちの郷土料理｜こっぱもち",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/koppa_mochi_kumamoto.html"
+  },
+  "maff-toriten_oita": {
+    "id": "maff-toriten_oita",
+    "title": "うちの郷土料理｜とり天",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/toriten_oita.html"
+  },
+  "maff-renkonno_suri_nagashi_jiru_miyazaki": {
+    "id": "maff-renkonno_suri_nagashi_jiru_miyazaki",
+    "title": "うちの郷土料理｜れんこんのすり流し汁",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/renkonno_suri_nagashi_jiru_miyazaki.html"
+  },
+  "maff-karaimonettabo_kagoshima": {
+    "id": "maff-karaimonettabo_kagoshima",
+    "title": "うちの郷土料理｜からいもねったぼ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/karaimonettabo_kagoshima.html"
+  },
+  "maff-47_12_okinawa": {
+    "id": "maff-47_12_okinawa",
+    "title": "うちの郷土料理｜イカスミ汁",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/47_12_okinawa.html"
+  },
+  "maff-jingisukan_hokkaido": {
+    "id": "maff-jingisukan_hokkaido",
+    "title": "うちの郷土料理｜ジンギスカン",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/jingisukan_hokkaido.html"
+  },
+  "maff-kaki_namasu_miyagi": {
+    "id": "maff-kaki_namasu_miyagi",
+    "title": "うちの郷土料理｜柿なます",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kaki_namasu_miyagi.html"
+  },
+  "maff-29_1_akita": {
+    "id": "maff-29_1_akita",
+    "title": "うちの郷土料理｜いぶりがっこ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/29_1_akita.html"
+  },
+  "maff-30_5_fukushima": {
+    "id": "maff-30_5_fukushima",
+    "title": "うちの郷土料理｜ほっきめし",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/30_5_fukushima.html"
+  },
+  "maff-iwashinounohanazuke_ibaraki": {
+    "id": "maff-iwashinounohanazuke_ibaraki",
+    "title": "うちの郷土料理｜いわしの卯の花漬け",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/iwashinounohanazuke_ibaraki.html"
+  },
+  "maff-31_5_tochigi": {
+    "id": "maff-31_5_tochigi",
+    "title": "うちの郷土料理｜さがんぼの煮つけ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/31_5_tochigi.html"
+  },
+  "maff-32_20_gunma": {
+    "id": "maff-32_20_gunma",
+    "title": "うちの郷土料理｜ソースカツ丼",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/32_20_gunma.html"
+  },
+  "maff-33_4_saitama": {
+    "id": "maff-33_4_saitama",
+    "title": "うちの郷土料理｜いがまんじゅう",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/33_4_saitama.html"
+  },
+  "maff-teppou_maki_chiba": {
+    "id": "maff-teppou_maki_chiba",
+    "title": "うちの郷土料理｜鉄砲巻き",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/teppou_maki_chiba.html"
+  },
+  "maff-34_29_tokyo": {
+    "id": "maff-34_29_tokyo",
+    "title": "うちの郷土料理｜串だんご",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/34_29_tokyo.html"
+  },
+  "maff-imomiso_niigata": {
+    "id": "maff-imomiso_niigata",
+    "title": "うちの郷土料理｜いもみそ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/imomiso_niigata.html"
+  },
+  "maff-37_10_toyama": {
+    "id": "maff-37_10_toyama",
+    "title": "うちの郷土料理｜昆布巻き",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/37_10_toyama.html"
+  },
+  "maff-kagafutokyurinoankake_ishikawa": {
+    "id": "maff-kagafutokyurinoankake_ishikawa",
+    "title": "うちの郷土料理｜加賀太きゅうりのあんかけ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kagafutokyurinoankake_ishikawa.html"
+  },
+  "maff-seige_fukui": {
+    "id": "maff-seige_fukui",
+    "title": "うちの郷土料理｜せいげ",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/seige_fukui.html"
+  },
+  "maff-ozara_yama_nashi": {
+    "id": "maff-ozara_yama_nashi",
+    "title": "うちの郷土料理｜おざら",
+    "publisher": "農林水産省",
+    "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/ozara_yama_nashi.html"
+  },
+  "jherit-story059": {
+    "id": "jherit-story059",
+    "title": "日本遺産ポータル｜構成文化財 story059",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story059/culturalproperties/"
+  },
+  "jherit-story091": {
+    "id": "jherit-story091",
+    "title": "日本遺産ポータル｜構成文化財 story091",
+    "publisher": "文化庁",
+    "url": "https://japan-heritage.bunka.go.jp/ja/stories/story091/culturalproperties/"
+  },
+  "mlit-air-map": {
+    "id": "mlit-air-map",
+    "title": "空港分布図 2026年4月1日現在",
+    "publisher": "国土交通省",
+    "url": "https://www.mlit.go.jp/koku/content/001975769.pdf"
+  },
+  "transport-rail": {
+    "id": "transport-rail",
+    "title": "九州旅客鉄道 路線図",
+    "publisher": "九州運輸局",
+    "url": "https://wwwtb.mlit.go.jp/kyushu/content/000374930.pdf#page=55"
+  },
+  "transport-orange": {
+    "id": "transport-orange",
+    "title": "肥薩おれんじ鉄道 鉄道事業再構築実施計画",
+    "publisher": "九州運輸局",
+    "url": "https://wwwtb.mlit.go.jp/kyushu/content/000366085.pdf#page=2"
+  },
+  "transport-takachiho": {
+    "id": "transport-takachiho",
+    "title": "会社概要",
+    "publisher": "高千穂あまてらす鉄道",
+    "url": "https://amaterasu-railway.jp/company"
+  },
+  "transport-kanmon": {
+    "id": "transport-kanmon",
+    "title": "関門海峡の歴史",
+    "publisher": "九州地方整備局 関門航路事務所",
+    "url": "https://www.pa.qsr.mlit.go.jp/kanmon/about/index_kaikyou.html"
+  },
+  "transport-air": {
+    "id": "transport-air",
+    "title": "空港一覧",
+    "publisher": "国土交通省",
+    "url": "https://www.mlit.go.jp/koku/15_bf_000310.html"
+  },
+  "transport-tokaido": {
+    "id": "transport-tokaido",
+    "title": "東海道新幹線の歴史",
+    "publisher": "JR東海",
+    "url": "https://company.jr-central.co.jp/company/about/outline.html"
+  },
+  "transport-yamanote": {
+    "id": "transport-yamanote",
+    "title": "路線図",
+    "publisher": "JR東日本",
+    "url": "https://www.jreast.co.jp/map/"
+  },
+  "transport-seikan": {
+    "id": "transport-seikan",
+    "title": "青函トンネル",
+    "publisher": "鉄道建設・運輸施設整備支援機構",
+    "url": "https://www.jrtt.go.jp/construction/achievement/seikan.html"
+  },
+  "transport-seto": {
+    "id": "transport-seto",
+    "title": "瀬戸大橋",
+    "publisher": "JB本四高速",
+    "url": "https://www.jb-honshi.co.jp/customer_index/guide/route-guide/seto-ohashi/"
+  },
+  "transport-akashi": {
+    "id": "transport-akashi",
+    "title": "明石海峡大橋",
+    "publisher": "JB本四高速",
+    "url": "https://www.jb-honshi.co.jp/customer_index/guide/route-guide/akashi-kaikyo/"
+  },
+  "transport-aqua": {
+    "id": "transport-aqua",
+    "title": "東京湾アクアライン",
+    "publisher": "NEXCO東日本",
+    "url": "https://www.e-nexco.co.jp/activity/word_data/wording/aqua_line/"
+  },
+  "transport-shimanami": {
+    "id": "transport-shimanami",
+    "title": "瀬戸内しまなみ海道",
+    "publisher": "JB本四高速",
+    "url": "https://www.jb-honshi.co.jp/customer_index/guide/route-guide/shimanami/"
+  },
+  "transport-kansai": {
+    "id": "transport-kansai",
+    "title": "関西国際空港",
+    "publisher": "関西エアポート",
+    "url": "https://www.kansai-airports.co.jp/company-profile/about-airports/kix.html"
+  },
+  "transport-yui": {
+    "id": "transport-yui",
+    "title": "路線図",
+    "publisher": "沖縄都市モノレール",
+    "url": "https://www.yui-rail.co.jp/routemap/"
+  },
+  "transport-linearmag": {
+    "id": "transport-linearmag",
+    "title": "リニモについて",
+    "publisher": "愛知高速交通",
+    "url": "https://www.linimo.jp/"
+  },
+  "archives-stories": {
+    "id": "archives-stories",
+    "title": "歴史と物語",
+    "publisher": "国立公文書館",
+    "url": "https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/data.html"
+  },
+  "nhk-kokokoza": {
+    "id": "nhk-kokokoza",
+    "title": "高校講座 日本史",
+    "publisher": "NHK",
+    "url": "https://www.nhk.or.jp/kokokoza/nihonshi/"
+  },
+  "oita-history": {
+    "id": "oita-history",
+    "title": "大分県の歴史散歩 大分県歴史年表",
+    "publisher": "NPO法人 地域観光プロデュースセンター",
+    "url": "https://www.oita-kyusyu.org/histok.html"
+  },
+  "mokizaki": {
+    "id": "mokizaki",
+    "title": "木崎原古戦場跡",
+    "publisher": "えびの市",
+    "url": "https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/5/896.html"
+  },
+  "early-specific-1": {
+    "id": "early-specific-1",
+    "title": "古事記",
+    "publisher": "国立公文書館",
+    "url": "https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/contents/01.html"
+  },
+  "early-specific-2": {
+    "id": "early-specific-2",
+    "title": "日本書紀",
+    "publisher": "国立公文書館",
+    "url": "https://www.archives.go.jp/exhibition/digital/rekishitomonogatari/contents/02.html"
+  },
+  "early-specific-4": {
+    "id": "early-specific-4",
+    "title": "三内丸山遺跡",
+    "publisher": "青森県",
+    "url": "https://sannaimaruyama.pref.aomori.jp/"
+  },
+  "early-specific-5": {
+    "id": "early-specific-5",
+    "title": "吉野ヶ里遺跡",
+    "publisher": "吉野ヶ里歴史公園",
+    "url": "https://www.yoshinogari.jp/"
+  },
+  "early-specific-8": {
+    "id": "early-specific-8",
+    "title": "稲荷山古墳と国宝金錯銘鉄剣",
+    "publisher": "埼玉県立さきたま史跡の博物館",
+    "url": "https://sakitama-muse.spec.ed.jp/"
+  },
+  "early-specific-9": {
+    "id": "early-specific-9",
+    "title": "亀塚古墳",
+    "publisher": "大分市",
+    "url": "https://www.city.oita.oita.jp/"
+  },
+  "ndl-chronology": {
+    "id": "ndl-chronology",
+    "title": "史料にみる日本の近代 主要年表",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/utility/chronology.html"
+  },
+  "ndl-modern-1": {
+    "id": "ndl-modern-1",
+    "title": "合衆国書翰和解",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description01.html#c111"
+  },
+  "ndl-modern-3": {
+    "id": "ndl-modern-3",
+    "title": "日米和親条約写",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description01.html#c112"
+  },
+  "ndl-modern-11": {
+    "id": "ndl-modern-11",
+    "title": "新政府綱領八策",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description02.html#c121"
+  },
+  "ndl-modern-12": {
+    "id": "ndl-modern-12",
+    "title": "議題草案",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description03.html#c131"
+  },
+  "ndl-modern-17": {
+    "id": "ndl-modern-17",
+    "title": "太政官職制沿革原文",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description04.html#c141"
+  },
+  "ndl-modern-18": {
+    "id": "ndl-modern-18",
+    "title": "伊藤博文手記 外遊日記",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description07.html#c171"
+  },
+  "ndl-modern-19": {
+    "id": "ndl-modern-19",
+    "title": "立国憲議",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description05.html#c151"
+  },
+  "ndl-modern-20": {
+    "id": "ndl-modern-20",
+    "title": "明治六年大久保参議起草政體ニ関スル意見書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description08.html#c181"
+  },
+  "ndl-modern-21": {
+    "id": "ndl-modern-21",
+    "title": "愛国公党本誓 （草案）",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description09.html#c191"
+  },
+  "ndl-modern-22": {
+    "id": "ndl-modern-22",
+    "title": "民撰議院設立建白草稿 （三種）",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description09.html#c193"
+  },
+  "ndl-modern-24": {
+    "id": "ndl-modern-24",
+    "title": "帝号大日本国政典 （草案）",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description06.html#c161"
+  },
+  "ndl-modern-25": {
+    "id": "ndl-modern-25",
+    "title": "政府改革図案",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description10.html#c1101"
+  },
+  "ndl-modern-26": {
+    "id": "ndl-modern-26",
+    "title": "立憲政体樹立の詔",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description01.html#c211"
+  },
+  "ndl-modern-28": {
+    "id": "ndl-modern-28",
+    "title": "日本国憲按",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description02.html#c221"
+  },
+  "ndl-modern-31": {
+    "id": "ndl-modern-31",
+    "title": "立志社建白写",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description12.html#c1121"
+  },
+  "ndl-modern-32": {
+    "id": "ndl-modern-32",
+    "title": "国会ヲ開設スル允可ヲ上願スル書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description13.html#c1131"
+  },
+  "ndl-modern-33": {
+    "id": "ndl-modern-33",
+    "title": "憲法中綱領之議",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description04.html#c241"
+  },
+  "ndl-modern-34": {
+    "id": "ndl-modern-34",
+    "title": "東洋大日本国々憲案",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha1/description14.html#c1141"
+  },
+  "ndl-modern-35": {
+    "id": "ndl-modern-35",
+    "title": "大隈重信の上奏文（写）",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description03.html#c231"
+  },
+  "ndl-modern-36": {
+    "id": "ndl-modern-36",
+    "title": "立憲政体調査につき特派理事欧洲派遣の勅書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description05.html#c251"
+  },
+  "ndl-modern-37": {
+    "id": "ndl-modern-37",
+    "title": "内閣職権",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description06.html#c261"
+  },
+  "ndl-modern-38": {
+    "id": "ndl-modern-38",
+    "title": "報告書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description08.html#c281"
+  },
+  "ndl-modern-39": {
+    "id": "ndl-modern-39",
+    "title": "夏島草案",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description07.html#c271"
+  },
+  "ndl-modern-41": {
+    "id": "ndl-modern-41",
+    "title": "憲法発布に際しての黒田首相演説",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description09.html#c291"
+  },
+  "ndl-modern-42": {
+    "id": "ndl-modern-42",
+    "title": "在外公使宛電信訓令案",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description22.html#c2221"
+  },
+  "ndl-modern-43": {
+    "id": "ndl-modern-43",
+    "title": "衆議院議員之証",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description11.html#c2111"
+  },
+  "ndl-modern-44": {
+    "id": "ndl-modern-44",
+    "title": "貴族院子爵議員選挙人確定名簿・投票用紙",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description11.html#c2112"
+  },
+  "ndl-modern-45": {
+    "id": "ndl-modern-45",
+    "title": "立憲自由党政綱調査箇条",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description10.html#c2101"
+  },
+  "ndl-modern-46": {
+    "id": "ndl-modern-46",
+    "title": "井上毅書翰 伊藤博文宛",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description12.html#c2121"
+  },
+  "ndl-modern-47": {
+    "id": "ndl-modern-47",
+    "title": "衆議院選挙候補者名簿",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description13.html#c2131"
+  },
+  "ndl-modern-48": {
+    "id": "ndl-modern-48",
+    "title": "「和協の詔勅」案",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description14.html#c2141"
+  },
+  "ndl-modern-50": {
+    "id": "ndl-modern-50",
+    "title": "蹇蹇余録草稿綴",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description23.html#c2231"
+  },
+  "ndl-modern-52": {
+    "id": "ndl-modern-52",
+    "title": "伊藤首相ノ施政方針談話要旨",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description17.html#c2171"
+  },
+  "ndl-modern-53": {
+    "id": "ndl-modern-53",
+    "title": "宣言",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description18.html#c2181"
+  },
+  "ndl-modern-54": {
+    "id": "ndl-modern-54",
+    "title": "伊藤大隈板垣会見録",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description18.html#c2182"
+  },
+  "ndl-modern-55": {
+    "id": "ndl-modern-55",
+    "title": "立憲政友会会則草案",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description19.html#c2191"
+  },
+  "ndl-modern-56": {
+    "id": "ndl-modern-56",
+    "title": "社会民主党結成届・党則（写）",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description20.html#c2201"
+  },
+  "ndl-modern-57": {
+    "id": "ndl-modern-57",
+    "title": "桂太郎自伝参[北清事変記述部分",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description24.html#c2241"
+  },
+  "ndl-modern-58": {
+    "id": "ndl-modern-58",
+    "title": "英独協商ト日露同盟",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description25.html#c2251"
+  },
+  "ndl-modern-59": {
+    "id": "ndl-modern-59",
+    "title": "陣中携行ノート其一",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description26.html#c2261"
+  },
+  "ndl-modern-61": {
+    "id": "ndl-modern-61",
+    "title": "西園寺公望書翰 桂太郎宛",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description21.html#c2211"
+  },
+  "ndl-modern-63": {
+    "id": "ndl-modern-63",
+    "title": "桂太郎覚書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha2/description27.html#c2271"
+  },
+  "ndl-modern-65": {
+    "id": "ndl-modern-65",
+    "title": "山県有朋意見書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description01.html#c311"
+  },
+  "ndl-modern-70": {
+    "id": "ndl-modern-70",
+    "title": "立憲同志会綱領並政策案",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description02.html#c321"
+  },
+  "ndl-modern-72": {
+    "id": "ndl-modern-72",
+    "title": "井上侯・大隈伯会見要領筆記",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description03.html#c331"
+  },
+  "ndl-modern-74": {
+    "id": "ndl-modern-74",
+    "title": "大隈首相ト四元老会見記",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description04.html#c341"
+  },
+  "ndl-modern-78": {
+    "id": "ndl-modern-78",
+    "title": "西比利亜出兵ニ関スル意見",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description05.html#c351"
+  },
+  "ndl-modern-79": {
+    "id": "ndl-modern-79",
+    "title": "大正七年日記",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description06.html#c361"
+  },
+  "ndl-modern-81": {
+    "id": "ndl-modern-81",
+    "title": "政治日誌 壱巻",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description08.html#c381"
+  },
+  "ndl-modern-83": {
+    "id": "ndl-modern-83",
+    "title": "講和ニ関スル方針",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description07.html#c371"
+  },
+  "ndl-modern-84": {
+    "id": "ndl-modern-84",
+    "title": "全国普選連合会決議",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description09.html#c391"
+  },
+  "ndl-modern-90": {
+    "id": "ndl-modern-90",
+    "title": "松本剛吉電報 平田東助宛",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description10.html#c3101"
+  },
+  "ndl-modern-92": {
+    "id": "ndl-modern-92",
+    "title": "首相就任演説稿",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description10.html#c3102"
+  },
+  "ndl-modern-93": {
+    "id": "ndl-modern-93",
+    "title": "大正十二年日記",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description11.html#c3111"
+  },
+  "ndl-modern-95": {
+    "id": "ndl-modern-95",
+    "title": "清浦内閣成立ノ顛末",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description12.html#c3121"
+  },
+  "ndl-modern-97": {
+    "id": "ndl-modern-97",
+    "title": "三派普選委員会決定案",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description13.html#c3131"
+  },
+  "ndl-modern-99": {
+    "id": "ndl-modern-99",
+    "title": "立憲民政党関西大会演説要旨",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description14.html#c3141"
+  },
+  "ndl-modern-101": {
+    "id": "ndl-modern-101",
+    "title": "日記",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description16.html#c3161"
+  },
+  "ndl-modern-105": {
+    "id": "ndl-modern-105",
+    "title": "倫敦会議ニ於ケル我最終態度決定ノ顛末",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description17.html#c3171"
+  },
+  "ndl-modern-106": {
+    "id": "ndl-modern-106",
+    "title": "第五九議会議場日誌",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha3/description18.html#c3181"
+  },
+  "ndl-modern-107": {
+    "id": "ndl-modern-107",
+    "title": "陸軍軍縮と西園寺公 [1",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description01.html#c411"
+  },
+  "ndl-modern-109": {
+    "id": "ndl-modern-109",
+    "title": "西園寺公望覚書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description02.html#c421"
+  },
+  "ndl-modern-110": {
+    "id": "ndl-modern-110",
+    "title": "議会振粛要綱",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description03.html#c431"
+  },
+  "ndl-modern-111": {
+    "id": "ndl-modern-111",
+    "title": "扇子",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description18.html#c4182"
+  },
+  "ndl-modern-113": {
+    "id": "ndl-modern-113",
+    "title": "粛軍ニ関スル意見書 村中孝次・磯部浅一",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description05.html#c451"
+  },
+  "ndl-modern-114": {
+    "id": "ndl-modern-114",
+    "title": "備忘録 七",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description04.html#c441"
+  },
+  "ndl-modern-115": {
+    "id": "ndl-modern-115",
+    "title": "選挙粛正婦人聯合会規約・選挙粛正の為に我が国四千万婦人に愬ふ 愛国婦人会",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description06.html#c461"
+  },
+  "ndl-modern-116": {
+    "id": "ndl-modern-116",
+    "title": "陸軍大臣告示",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description07.html#c471"
+  },
+  "ndl-modern-118": {
+    "id": "ndl-modern-118",
+    "title": "大命拝辞の上奏控",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description08.html#c481"
+  },
+  "ndl-modern-121": {
+    "id": "ndl-modern-121",
+    "title": "宣言 社会大衆党第六年度大会",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description09.html#c491"
+  },
+  "ndl-modern-122": {
+    "id": "ndl-modern-122",
+    "title": "昭和十七年度国民動員実施計画",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description19.html#c4191"
+  },
+  "ndl-modern-124": {
+    "id": "ndl-modern-124",
+    "title": "斎藤代議士勧告拒否の弁",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description10.html#c4101"
+  },
+  "ndl-modern-125": {
+    "id": "ndl-modern-125",
+    "title": "日記 有馬頼寧",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description11.html#c4111"
+  },
+  "ndl-modern-126": {
+    "id": "ndl-modern-126",
+    "title": "各政党解党届",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description11.html#c4112"
+  },
+  "ndl-modern-129": {
+    "id": "ndl-modern-129",
+    "title": "大政翼賛会実践要綱",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description12.html#c4121"
+  },
+  "ndl-modern-132": {
+    "id": "ndl-modern-132",
+    "title": "近衛文麿書翰 有田八郎宛",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description13.html#c4131"
+  },
+  "ndl-modern-133": {
+    "id": "ndl-modern-133",
+    "title": "大日本婦人会概況",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description15.html#c4151"
+  },
+  "ndl-modern-134": {
+    "id": "ndl-modern-134",
+    "title": "翼賛政治会創立総会次第 翼賛政治会規約 宣言・綱領",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description14.html#c4141"
+  },
+  "ndl-modern-137": {
+    "id": "ndl-modern-137",
+    "title": "昭和十九年日誌 九月 十月",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description16.html#c4161"
+  },
+  "ndl-modern-143": {
+    "id": "ndl-modern-143",
+    "title": "大木手記 昭和廿年五月十六日―六月八日 七月十四日 戦災",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description20.html#c4201"
+  },
+  "ndl-modern-145": {
+    "id": "ndl-modern-145",
+    "title": "広島復興都市計画街路網公園配置図 縮尺二万分ノ一",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description21.html#c4212"
+  },
+  "ndl-modern-147": {
+    "id": "ndl-modern-147",
+    "title": "長崎市全図 縮尺一万分ノ一",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha4/description21.html#c4213"
+  },
+  "ndl-modern-149": {
+    "id": "ndl-modern-149",
+    "title": "吉田茂書翰 来栖三郎宛",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description01.html#c511"
+  },
+  "ndl-modern-151": {
+    "id": "ndl-modern-151",
+    "title": "大東亜戦争ヲ不利ナル終結ニ導キタル原因並ニ其責任ノ所在ヲ明カニスルタメ政府ノ執ルベキ措置ニ関スル質問",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description02.html#c521"
+  },
+  "ndl-modern-152": {
+    "id": "ndl-modern-152",
+    "title": "U.S. Initial Post-Surrender Policy for Japan (SWNCC150/4/A)",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description03.html#c531"
+  },
+  "ndl-modern-153": {
+    "id": "ndl-modern-153",
+    "title": "Memorandum for: Imperial Japanese Government. Through: Central Liaison Office,",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description03.html#c532"
+  },
+  "ndl-modern-154": {
+    "id": "ndl-modern-154",
+    "title": "新日本自由党結成準備記録",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description04.html#c541"
+  },
+  "ndl-modern-160": {
+    "id": "ndl-modern-160",
+    "title": "Memorandum for: Imperial Japanese Government. Through: Central Liaison Office,",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description07.html#c571"
+  },
+  "ndl-modern-161": {
+    "id": "ndl-modern-161",
+    "title": "憲法改正要綱",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description06.html#c561"
+  },
+  "ndl-modern-162": {
+    "id": "ndl-modern-162",
+    "title": "憲法改正草案要綱",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description06.html#c563"
+  },
+  "ndl-modern-163": {
+    "id": "ndl-modern-163",
+    "title": "戦後第一回総選挙ポスター",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description05.html#c551"
+  },
+  "ndl-modern-166": {
+    "id": "ndl-modern-166",
+    "title": "Memorandum for: Imperial Japanese Government. Through: Central Liaison Office,",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description08.html#c581"
+  },
+  "ndl-modern-167": {
+    "id": "ndl-modern-167",
+    "title": "Recommendations with Respect to U.S.Policy toward Japan（NSC13/2）",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description10.html#c5101"
+  },
+  "ndl-modern-168": {
+    "id": "ndl-modern-168",
+    "title": "参議院議員候補者ポスター",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description05.html#c552"
+  },
+  "ndl-modern-170": {
+    "id": "ndl-modern-170",
+    "title": "吉田茂書翰 牧野伸顕宛",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description09.html#c591"
+  },
+  "ndl-modern-173": {
+    "id": "ndl-modern-173",
+    "title": "なぜ首切に反対するのか",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description11.html#c5111"
+  },
+  "ndl-modern-174": {
+    "id": "ndl-modern-174",
+    "title": "Douglas MacArthur's Letter to Prime Minister",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description12.html#c5121"
+  },
+  "ndl-modern-176": {
+    "id": "ndl-modern-176",
+    "title": "Douglas MacArthur's Letter to Prime Minister",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description13.html#c5132"
+  },
+  "ndl-modern-177": {
+    "id": "ndl-modern-177",
+    "title": "結成大会議案書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description11.html#c5112"
+  },
+  "ndl-modern-179": {
+    "id": "ndl-modern-179",
+    "title": "講和安保両条約に対する態度決定について",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha5/description14.html#c5141"
+  },
+  "ndl-modern-181": {
+    "id": "ndl-modern-181",
+    "title": "改進党綱領・宣言・政策大綱他",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description02.html#c621"
+  },
+  "ndl-modern-184": {
+    "id": "ndl-modern-184",
+    "title": "吉田茂書翰 林譲治・益谷秀次宛",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description03.html#c631"
+  },
+  "ndl-modern-185": {
+    "id": "ndl-modern-185",
+    "title": "鳩山一郎書翰 吉田茂宛",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description03.html#c632"
+  },
+  "ndl-modern-189": {
+    "id": "ndl-modern-189",
+    "title": "分党声明書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description03.html#c633"
+  },
+  "ndl-modern-196": {
+    "id": "ndl-modern-196",
+    "title": "新党促進準備会",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description04.html#c641"
+  },
+  "ndl-modern-197": {
+    "id": "ndl-modern-197",
+    "title": "総理大臣に進言(閣議席上)",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description05.html#c651"
+  },
+  "ndl-modern-199": {
+    "id": "ndl-modern-199",
+    "title": "日本社会党統一大会宣誓書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description06.html#c661"
+  },
+  "ndl-modern-200": {
+    "id": "ndl-modern-200",
+    "title": "日誌",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description07.html#c671"
+  },
+  "ndl-modern-201": {
+    "id": "ndl-modern-201",
+    "title": "日ソ交渉関係メモ",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description08.html#c681"
+  },
+  "ndl-modern-203": {
+    "id": "ndl-modern-203",
+    "title": "遊説演説原稿",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description09.html#c691"
+  },
+  "ndl-modern-207": {
+    "id": "ndl-modern-207",
+    "title": "議事運営に関する要求書",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description10.html#c6101"
+  },
+  "ndl-modern-210": {
+    "id": "ndl-modern-210",
+    "title": "訪中帰国挨拶状",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description11.html#c6111"
+  },
+  "ndl-modern-213": {
+    "id": "ndl-modern-213",
+    "title": "綱領問題",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description12.html#c6121"
+  },
+  "ndl-modern-214": {
+    "id": "ndl-modern-214",
+    "title": "ノート",
+    "publisher": "国立国会図書館",
+    "url": "https://www.ndl.go.jp/modern/cha6/description13.html#c6131"
+  },
+  "nagoya-kurashi": {
+    "id": "nagoya-kurashi",
+    "title": "昔のくらし体験学習 参考資料",
+    "publisher": "名古屋市博物館",
+    "url": "https://www.museum.city.nagoya.jp/document/school/kurashi/25shiori-v1.pdf"
+  },
+  "showa-chronology": {
+    "id": "showa-chronology",
+    "title": "昭和の年表",
+    "publisher": "昭和館",
+    "url": "https://showakan.jp/about/showa-chronology/"
+  },
+  "stat2026": {
+    "id": "stat2026",
+    "title": "日本の統計2026",
+    "publisher": "総務省統計局",
+    "url": "https://www.stat.go.jp/data/nihon/pdf/26nihon.pdf"
+  },
+  "ndl-provinces": {
+    "id": "ndl-provinces",
+    "title": "旧国名",
+    "publisher": "国立国会図書館",
+    "url": "https://dl.ndl.go.jp/static/files/kyukokumei.pdf"
+  },
+  "gsi-endpoint": {
+    "id": "gsi-endpoint",
+    "title": "日本の東西南北端点の経度緯度",
+    "publisher": "国土地理院",
+    "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm"
+  },
+  "commons-photo-001": {
+    "id": "commons-photo-001",
+    "title": "Inuyama_Castle_(1),_Kitakoken_Inuyama_Inuyama_City_2023.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Inuyama_Castle_%281%29%2C_Kitakoken_Inuyama_Inuyama_City_2023.jpg"
+  },
+  "commons-photo-002": {
+    "id": "commons-photo-002",
+    "title": "Hirosaki-castle_Aomori_with_Sakura_blossoms.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hirosaki-castle_Aomori_with_Sakura_blossoms.jpg"
+  },
+  "commons-photo-003": {
+    "id": "commons-photo-003",
+    "title": "松山城天守_(2372904566).jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%BE%E5%B1%B1%E5%9F%8E%E5%A4%A9%E5%AE%88_%282372904566%29.jpg"
+  },
+  "commons-photo-004": {
+    "id": "commons-photo-004",
+    "title": "Kumamoto_Castle_Keep_Tower_20221022-3.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kumamoto_Castle_Keep_Tower_20221022-3.jpg"
+  },
+  "commons-photo-005": {
+    "id": "commons-photo-005",
+    "title": "Fukuoka_castle_2006_01.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Fukuoka_castle_2006_01.jpg"
+  },
+  "commons-photo-007": {
+    "id": "commons-photo-007",
+    "title": "Goromon_Gate_ac_(1).jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Goromon_Gate_ac_%281%29.jpg"
+  },
+  "commons-photo-008": {
+    "id": "commons-photo-008",
+    "title": "Kishiwada_Castle_Kishiwada_Osaka_pref_Japan04s3.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kishiwada_Castle_Kishiwada_Osaka_pref_Japan04s3.jpg"
+  },
+  "commons-photo-010": {
+    "id": "commons-photo-010",
+    "title": "Nagoya_Castle_7.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Nagoya_Castle_7.jpg"
+  },
+  "commons-photo-011": {
+    "id": "commons-photo-011",
+    "title": "Kawagoe-Castle_Honmaru-Goten.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kawagoe-Castle_Honmaru-Goten.jpg"
+  },
+  "commons-photo-012": {
+    "id": "commons-photo-012",
+    "title": "竹田城.JPG",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%E7%AB%B9%E7%94%B0%E5%9F%8E.JPG"
+  },
+  "commons-photo-013": {
+    "id": "commons-photo-013",
+    "title": "Sumoto_Castle_Awaji_Island_Japan01s.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sumoto_Castle_Awaji_Island_Japan01s.jpg"
+  },
+  "commons-photo-014": {
+    "id": "commons-photo-014",
+    "title": "Kanata_Castle,_tounan-sekirui-1.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kanata_Castle%2C_tounan-sekirui-1.jpg"
+  },
+  "commons-photo-016": {
+    "id": "commons-photo-016",
+    "title": "Aoi_Aso-jinja,_romon-1.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Aoi_Aso-jinja%2C_romon-1.jpg"
+  },
+  "place-wiki-017": {
+    "id": "place-wiki-017",
+    "title": "太宰府天満宮",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/太宰府天満宮"
+  },
+  "commons-photo-017": {
+    "id": "commons-photo-017",
+    "title": "20100719_Dazaifu_Tenmangu_Shrine_3328.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:20100719_Dazaifu_Tenmangu_Shrine_3328.jpg"
+  },
+  "place-wiki-018": {
+    "id": "place-wiki-018",
+    "title": "祐徳稲荷神社",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/祐徳稲荷神社"
+  },
+  "commons-photo-018": {
+    "id": "commons-photo-018",
+    "title": "祐徳稲荷神社_楼門.JPG",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%E7%A5%90%E5%BE%B3%E7%A8%B2%E8%8D%B7%E7%A5%9E%E7%A4%BE_%E6%A5%BC%E9%96%80.JPG"
+  },
+  "place-wiki-019": {
+    "id": "place-wiki-019",
+    "title": "宇佐神宮",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/宇佐神宮"
+  },
+  "commons-photo-019": {
+    "id": "commons-photo-019",
+    "title": "Usa_Shrine_Nanchu_Romon.JPG",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Usa_Shrine_Nanchu_Romon.JPG"
+  },
+  "place-wiki-020": {
+    "id": "place-wiki-020",
+    "title": "霧島神宮",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/霧島神宮"
+  },
+  "commons-photo-020": {
+    "id": "commons-photo-020",
+    "title": "Kirishima-Jingu_Front.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kirishima-Jingu_Front.jpg"
+  },
+  "place-wiki-021": {
+    "id": "place-wiki-021",
+    "title": "宗像大社",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/宗像大社"
+  },
+  "commons-photo-021": {
+    "id": "commons-photo-021",
+    "title": "Munakata-taisha,_shaden.JPG",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Munakata-taisha%2C_shaden.JPG"
+  },
+  "place-wiki-022": {
+    "id": "place-wiki-022",
+    "title": "鵜戸神宮",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/鵜戸神宮"
+  },
+  "commons-photo-022": {
+    "id": "commons-photo-022",
+    "title": "Udo-jingu_Main-shrine.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Udo-jingu_Main-shrine.jpg"
+  },
+  "place-wiki-023": {
+    "id": "place-wiki-023",
+    "title": "高千穂神社",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/高千穂神社"
+  },
+  "commons-photo-023": {
+    "id": "commons-photo-023",
+    "title": "たかちほ９.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%E3%81%9F%E3%81%8B%E3%81%A1%E3%81%BB%EF%BC%99.jpg"
+  },
+  "place-wiki-024": {
+    "id": "place-wiki-024",
+    "title": "大浦天主堂",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/大浦天主堂"
+  },
+  "commons-photo-024": {
+    "id": "commons-photo-024",
+    "title": "Oura_Cathedral_20180623.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Oura_Cathedral_20180623.jpg"
+  },
+  "place-wiki-025": {
+    "id": "place-wiki-025",
+    "title": "平等院",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/平等院"
+  },
+  "commons-photo-025": {
+    "id": "commons-photo-025",
+    "title": "Phoenix_Hall_in_Byodo-in_Temple,_Ujirenge_Uji_city_2026.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Phoenix_Hall_in_Byodo-in_Temple%2C_Ujirenge_Uji_city_2026.jpg"
+  },
+  "commons-photo-026": {
+    "id": "commons-photo-026",
+    "title": "Itsukushima_Shrine_Torii_Gate_(13890465459).jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_Torii_Gate_%2813890465459%29.jpg"
+  },
+  "place-wiki-027": {
+    "id": "place-wiki-027",
+    "title": "出雲大社",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/出雲大社"
+  },
+  "commons-photo-027": {
+    "id": "commons-photo-027",
+    "title": "Haiden_of_Izumo-taisha-1.JPG",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Haiden_of_Izumo-taisha-1.JPG"
+  },
+  "place-wiki-028": {
+    "id": "place-wiki-028",
+    "title": "三内丸山遺跡",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/三内丸山遺跡"
+  },
+  "commons-photo-028": {
+    "id": "commons-photo-028",
+    "title": "140913_Sannai-Maruyama_site_Aomori_Japan01bs6bs6.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:140913_Sannai-Maruyama_site_Aomori_Japan01bs6bs6.jpg"
+  },
+  "place-wiki-029": {
+    "id": "place-wiki-029",
+    "title": "石見銀山",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/石見銀山"
+  },
+  "commons-photo-029": {
+    "id": "commons-photo-029",
+    "title": "Shimizudani_Refinery_Ruins_at_Iwami_Ginzan_Silver_Mine_001.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Shimizudani_Refinery_Ruins_at_Iwami_Ginzan_Silver_Mine_001.jpg"
+  },
+  "place-wiki-030": {
+    "id": "place-wiki-030",
+    "title": "日光東照宮",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/日光東照宮"
+  },
+  "commons-photo-030": {
+    "id": "commons-photo-030",
+    "title": "Nikko_Toshogu_Yomeimon_Gate_2024.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Nikko_Toshogu_Yomeimon_Gate_2024.jpg"
+  },
+  "place-wiki-031": {
+    "id": "place-wiki-031",
+    "title": "金閣寺",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/金閣寺"
+  },
+  "commons-photo-031": {
+    "id": "commons-photo-031",
+    "title": "Kinkaku-ji_2015.JPG",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kinkaku-ji_2015.JPG"
+  },
+  "place-wiki-032": {
+    "id": "place-wiki-032",
+    "title": "慈照寺",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/慈照寺"
+  },
+  "commons-photo-032": {
+    "id": "commons-photo-032",
+    "title": "Ginkakuji_Kyoto03-r.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Ginkakuji_Kyoto03-r.jpg"
+  },
+  "place-wiki-033": {
+    "id": "place-wiki-033",
+    "title": "東大寺",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/東大寺"
+  },
+  "commons-photo-033": {
+    "id": "commons-photo-033",
+    "title": "東大寺_大仏殿（2024年）.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E5%A4%A7%E5%AF%BA_%E5%A4%A7%E4%BB%8F%E6%AE%BF%EF%BC%882024%E5%B9%B4%EF%BC%89.jpg"
+  },
+  "place-wiki-034": {
+    "id": "place-wiki-034",
+    "title": "法隆寺",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/法隆寺"
+  },
+  "commons-photo-034": {
+    "id": "commons-photo-034",
+    "title": "Horyu-ji45s2s4500.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Horyu-ji45s2s4500.jpg"
+  },
+  "place-wiki-035": {
+    "id": "place-wiki-035",
+    "title": "春日大社",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/春日大社"
+  },
+  "commons-photo-035": {
+    "id": "commons-photo-035",
+    "title": "Kasuga-taisha,_chumon-1.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kasuga-taisha%2C_chumon-1.jpg"
+  },
+  "place-wiki-036": {
+    "id": "place-wiki-036",
+    "title": "鶴岡八幡宮",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/鶴岡八幡宮"
+  },
+  "commons-photo-036": {
+    "id": "commons-photo-036",
+    "title": "TsurugaokaHachimangu_by_ulysses_powers_in_Kamakura.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:TsurugaokaHachimangu_by_ulysses_powers_in_Kamakura.jpg"
+  },
+  "place-wiki-037": {
+    "id": "place-wiki-037",
+    "title": "室生寺",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/室生寺"
+  },
+  "commons-photo-037": {
+    "id": "commons-photo-037",
+    "title": "Murouji,_hondou-3.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Murouji%2C_hondou-3.jpg"
+  },
+  "place-wiki-038": {
+    "id": "place-wiki-038",
+    "title": "明治神宮",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/明治神宮"
+  },
+  "commons-photo-038": {
+    "id": "commons-photo-038",
+    "title": "Courtyard_of_Meiji_Shrine_20190717.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Courtyard_of_Meiji_Shrine_20190717.jpg"
+  },
+  "place-wiki-039": {
+    "id": "place-wiki-039",
+    "title": "旧岩崎邸庭園",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/旧岩崎邸庭園"
+  },
+  "commons-photo-039": {
+    "id": "commons-photo-039",
+    "title": "Former_Iwasaki_Family_House_and_Garden_2010.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Former_Iwasaki_Family_House_and_Garden_2010.jpg"
+  },
+  "place-wiki-040": {
+    "id": "place-wiki-040",
+    "title": "三溪園",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/三溪園"
+  },
+  "commons-photo-040": {
+    "id": "commons-photo-040",
+    "title": "Sangkaien_Garden.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Sangkaien_Garden.jpg"
+  },
+  "place-wiki-041": {
+    "id": "place-wiki-041",
+    "title": "小石川後楽園",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/小石川後楽園"
+  },
+  "commons-photo-041": {
+    "id": "commons-photo-041",
+    "title": "Koishikawa_korakuen_-_Osensui_and_Horaijima.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Koishikawa_korakuen_-_Osensui_and_Horaijima.jpg"
+  },
+  "place-wiki-042": {
+    "id": "place-wiki-042",
+    "title": "兼六園",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/兼六園"
+  },
+  "commons-photo-042": {
+    "id": "commons-photo-042",
+    "title": "Kenrokuen10-r.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kenrokuen10-r.jpg"
+  },
+  "place-wiki-043": {
+    "id": "place-wiki-043",
+    "title": "伊勢神宮",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/伊勢神宮"
+  },
+  "commons-photo-043": {
+    "id": "commons-photo-043",
+    "title": "Naiku_001.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Naiku_001.jpg"
+  },
+  "place-wiki-044": {
+    "id": "place-wiki-044",
+    "title": "比叡山延暦寺",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/比叡山延暦寺"
+  },
+  "commons-photo-044": {
+    "id": "commons-photo-044",
+    "title": "Enryakuji_Konponchudo04n4272.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Enryakuji_Konponchudo04n4272.jpg"
+  },
+  "place-wiki-045": {
+    "id": "place-wiki-045",
+    "title": "博物館明治村",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/博物館明治村"
+  },
+  "commons-photo-045": {
+    "id": "commons-photo-045",
+    "title": "Meijimura1.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Meijimura1.jpg"
+  },
+  "place-wiki-046": {
+    "id": "place-wiki-046",
+    "title": "大山祇神社",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/大山祇神社"
+  },
+  "commons-photo-046": {
+    "id": "commons-photo-046",
+    "title": "Ohyamazumi_Shrine_Haiden.JPG",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Ohyamazumi_Shrine_Haiden.JPG"
+  },
+  "place-wiki-047": {
+    "id": "place-wiki-047",
+    "title": "竹生島",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/竹生島"
+  },
+  "commons-photo-047": {
+    "id": "commons-photo-047",
+    "title": "Chikubu_island01s3200.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Chikubu_island01s3200.jpg"
+  },
+  "place-wiki-048": {
+    "id": "place-wiki-048",
+    "title": "熊野本宮大社",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/熊野本宮大社"
+  },
+  "commons-photo-048": {
+    "id": "commons-photo-048",
+    "title": "Inside_the_Kumano_Hongu_Taisha.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Inside_the_Kumano_Hongu_Taisha.jpg"
+  },
+  "place-wiki-049": {
+    "id": "place-wiki-049",
+    "title": "熊野速玉大社",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/熊野速玉大社"
+  },
+  "commons-photo-049": {
+    "id": "commons-photo-049",
+    "title": "Kumanohayatama-taisha12s5s4200.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Kumanohayatama-taisha12s5s4200.jpg"
+  },
+  "place-wiki-050": {
+    "id": "place-wiki-050",
+    "title": "熊野那智大社",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/熊野那智大社"
+  },
+  "commons-photo-050": {
+    "id": "commons-photo-050",
+    "title": "Shrine_Kumano_nachi01.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Shrine_Kumano_nachi01.jpg"
+  },
+  "place-wiki-051": {
+    "id": "place-wiki-051",
+    "title": "青岸渡寺",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/青岸渡寺"
+  },
+  "commons-photo-051": {
+    "id": "commons-photo-051",
+    "title": "Seigantoji01.JPG",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Seigantoji01.JPG"
+  },
+  "place-wiki-052": {
+    "id": "place-wiki-052",
+    "title": "醍醐寺",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/醍醐寺"
+  },
+  "commons-photo-052": {
+    "id": "commons-photo-052",
+    "title": "Daigoji_Kyoto01s5s4110.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Daigoji_Kyoto01s5s4110.jpg"
+  },
+  "place-wiki-053": {
+    "id": "place-wiki-053",
+    "title": "日御碕神社",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/日御碕神社"
+  },
+  "commons-photo-053": {
+    "id": "commons-photo-053",
+    "title": "Hinomisaki-jinja_Two-storied_Gate_001.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Hinomisaki-jinja_Two-storied_Gate_001.jpg"
+  },
+  "commons-photo-054": {
+    "id": "commons-photo-054",
+    "title": "Naritasan-Shinshoji-Temple-2008.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Naritasan-Shinshoji-Temple-2008.jpg"
+  },
+  "place-wiki-055": {
+    "id": "place-wiki-055",
+    "title": "瑞巌寺",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/瑞巌寺"
+  },
+  "commons-photo-055": {
+    "id": "commons-photo-055",
+    "title": "211030_Zuigan-ji_Matsushima_Miyagi_pref_Japan11s3.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:211030_Zuigan-ji_Matsushima_Miyagi_pref_Japan11s3.jpg"
+  },
+  "place-wiki-056": {
+    "id": "place-wiki-056",
+    "title": "善光寺",
+    "publisher": "ウィキペディア（所在地参照）",
+    "url": "https://ja.wikipedia.org/wiki/善光寺"
+  },
+  "commons-photo-056": {
+    "id": "commons-photo-056",
+    "title": "Zenkoji_Temple_Hondo.jpg",
+    "publisher": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Zenkoji_Temple_Hondo.jpg"
+  },
+  "shimabara-okitanawate": {
+    "id": "shimabara-okitanawate",
+    "title": "沖田畷古戦場跡",
+    "publisher": "島原市",
+    "url": "https://www.city.shimabara.lg.jp/rekishi/page2793.html"
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "rank-01",
+    "name": "雑学入門",
+    "requiredUniqueCorrect": 0,
+    "icon": "assets/ranks/rank-01.svg"
+  },
+  {
+    "id": "rank-02",
+    "name": "雑学愛好家",
+    "requiredUniqueCorrect": 50,
+    "icon": "assets/ranks/rank-02.svg"
+  },
+  {
+    "id": "rank-03",
+    "name": "雑学名人",
+    "requiredUniqueCorrect": 150,
+    "icon": "assets/ranks/rank-03.svg"
+  },
+  {
+    "id": "rank-04",
+    "name": "雑学博士",
+    "requiredUniqueCorrect": 300,
+    "icon": "assets/ranks/rank-04.svg"
+  },
+  {
+    "id": "rank-05",
+    "name": "博識の達人",
+    "requiredUniqueCorrect": 500,
+    "icon": "assets/ranks/rank-05.svg"
+  },
+  {
+    "id": "rank-06",
+    "name": "雑学師範",
+    "requiredUniqueCorrect": 800,
+    "icon": "assets/ranks/rank-06.svg"
+  },
+  {
+    "id": "rank-07",
+    "name": "雑学将軍",
+    "requiredUniqueCorrect": 1200,
+    "icon": "assets/ranks/rank-07.svg"
+  },
+  {
+    "id": "rank-08",
+    "name": "雑学天下人",
+    "requiredUniqueCorrect": 1600,
+    "icon": "assets/ranks/rank-08.svg"
+  },
+  {
+    "id": "rank-09",
+    "name": "日本雑学王",
+    "requiredUniqueCorrect": 2000,
+    "icon": "assets/ranks/rank-09.svg"
+  }
+]

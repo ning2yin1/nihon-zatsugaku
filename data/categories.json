@@ -1,0 +1,52 @@
+[
+  {
+    "id": "castle",
+    "name": "お城・城跡",
+    "targetCount": 400
+  },
+  {
+    "id": "geo",
+    "name": "地名・都道府県",
+    "targetCount": 400
+  },
+  {
+    "id": "history",
+    "name": "日本史",
+    "targetCount": 300
+  },
+  {
+    "id": "people",
+    "name": "歴史上の人物",
+    "targetCount": 200
+  },
+  {
+    "id": "map",
+    "name": "地図・地形",
+    "targetCount": 200
+  },
+  {
+    "id": "site",
+    "name": "神社仏閣・名所",
+    "targetCount": 150
+  },
+  {
+    "id": "showa",
+    "name": "昭和・昔の暮らし",
+    "targetCount": 100
+  },
+  {
+    "id": "culture",
+    "name": "郷土文化・祭り",
+    "targetCount": 100
+  },
+  {
+    "id": "trivia",
+    "name": "日本一・その他雑学",
+    "targetCount": 100
+  },
+  {
+    "id": "transport",
+    "name": "鉄道・交通",
+    "targetCount": 50
+  }
+]
